@@ -4,19 +4,19 @@
 
 
 ## Doelgroep: 
-Jongvolwassenen
+Volwassenen
 
 ## Gebruikersbelangen:
-### Moet
-* Omgeving
-* Leeftijd
-* Geslacht
-* Soort
-* Prijs
-* Formaat
-* Tijd besteding
+### Must
+* Environment
+* Age
+* Sex
+* Type
+* Price
+* Size
+* Tijd consuming
 
-### Overig
+### Extra
 * Status
 
 
