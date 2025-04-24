@@ -1,11 +1,13 @@
-Welcome to the ProjectTech wiki!
+# Welcome to the ProjectTech wiki!
 
-Concept: Traveling App
+## Concept: 
+Traveling App
 
-Doelgroep: Jongvolwassenen
+## Doelgroep: 
+Jongvolwassenen
 
-Gebruikersbelangen:
+## Gebruikersbelangen:
 
-Technische analyse:
+## Technische analyse:
 
 
