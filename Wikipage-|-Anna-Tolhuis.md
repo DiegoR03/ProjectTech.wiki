@@ -12,3 +12,6 @@ Deze gebruiker vind veel huisdieren leuk en wilt ze graag op 1 plek terug kunnen
 
 ### De gebruikers met gezinnen
 Deze gebruikers zijn opzoek naar een huisdier dat past bij hun drukke gezin en willen een makkelijke manier om een huisdier te kunnen filteren op gezinsvriendelijkheid, leeftijd (het liefst jong, zodat hij mee kan groeien met de familie) en activiteit. Zo hopen zij de perfecte uitbreiding te vinden voor het gezin.
+
+### De gebruiker die wat wilt delen
+Deze gebruiker heeft net een nieuw nestje met kittens gekregen, en wilt zorgen dat zij een thuis krijgen door dit op een gemakkelijke manier te kunnen delen met eigenschappen foto's etc.
