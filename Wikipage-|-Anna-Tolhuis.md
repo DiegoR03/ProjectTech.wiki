@@ -4,6 +4,8 @@ Hierin komen alle onderdelen van mijn ontwerp keuzes, proces en leermomenten, om
 
 ## Job story's
 
-1. Waneer ik naar een huisdier zoek, wil ik gemakkelijk mijn eisen kunnen filteren, zodat ik een huisdieren kan vinden die in deze eisen vallen. (Bijvoorbeeld gebruiker heeft een allergie voor veren en kan dit met een filter aangeven, zodat er alleen dieren zonder veren naar voren komen.
-2. Waneer ik de applicatie open, wil ik gemakkelijk de huisdieren terug vinden die ik interessant vind, want dan kan ik daar uit een keuze kunnen maken
-3. Waneer ik een nieuw huisdier beschikbaar heb, wil ik dit gemakkelijk kunnen delen, zodat ook dit diertje snel een huisje kan vinden. (Deze heb ik gedaan vanuit de POV van een asiel, als dat mogelijk is misschien ook interessant?)
+### De ik heb veel eisen gebruiker
+Deze gebruiker is veel eisend en heeft ook nog eens een allergie.. Hierdoor wilt hij gemakkelijk kunnen filteren op zijn eisen, zoals hij moet niet te groot zijn en kan geen veren hebben, want daar is hij allergisch voor. Want zo kan hij met gemaak een diertje vinden dat goed bij hem past.
+
+### De gebruiker die een bewaar plek wilt
+Deze gebruiker vind veel huisdieren leuk en wilt ze graag op 1 plek terug kunnen vinden. Want op deze manier kan hij snel zijn favoriete huisdieren terug kunnen vinden en zien of deze nog beschikbaar zijn voor adoptie.
