@@ -7,6 +7,11 @@ Traveling App
 Jongvolwassenen
 
 ## Gebruikersbelangen:
+* Land
+* Budget
+* Samen reizen
+* Leeftijd
+* Interesses
 
 ## Technische analyse:
 
