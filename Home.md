@@ -14,7 +14,7 @@ Volwassenen
 * Type
 * Price
 * Size
-* Tijd consuming
+* Time consumption
 
 ### Extra
 * Status
