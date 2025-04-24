@@ -2,7 +2,7 @@ Hier komt het werk van Ocean Gonen
 
 ## Job stories:
 
-### De Familiebetrokken
+### De Familiegebruiker
 Wanneer ik een huisdier wil adopteren en mijn gezin moet betrekken bij de beslissing,
 wil ik een functie in de app die het mogelijk maakt om dierenprofielen te delen met mijn gezinsleden,
 zodat we samen kunnen bespreken welk huisdier we willen adopteren en er een gezamenlijke beslissing genomen kan worden.
