@@ -48,3 +48,9 @@ Fashion website
 
 ## Xavannah Baars
 ### Ideeën:
+
+Eigen vakantie samenstellen
+- Hoelang wil je op vakantie?
+- Wil je ver of dichtbij? 
+- Rondreizen of op een plek blijven?
+- Rustig of intensieve activiteiten?
