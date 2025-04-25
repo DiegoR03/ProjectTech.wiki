@@ -1,10 +1,10 @@
 # Welcome to the ProjectTech wiki!
 
 ## Concept: 
-Huisdieren website
+Pet adoption website
 
 ## Doelgroep: 
-Volwassenen
+Adults
 
 ## Gebruikersbelangen:
 ### Must
