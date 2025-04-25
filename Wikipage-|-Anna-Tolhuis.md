@@ -5,7 +5,7 @@ Hierin komen alle onderdelen van mijn ontwerp keuzes, proces en leermomenten, om
 ## Job story's
 
 ### De oudere gebruiker
-Deze gebruiker is wat ouder en zoekt een huisdier die niet te druk is en al wat ouder. Hij wil dit gemakkelijk kunnen uitzoeken, omdat ze technisch niet zo goed zijn. 
+Deze gebruiker is wat ouder en zoekt een huisdier die niet te druk is en al wat ouder, hij vind het niet erg om wat meer tijd in het huisdier te steken aangezien hij er genoeg tijd voor heeft. Hij wil dit gemakkelijk kunnen uitzoeken, omdat ze technisch niet zo goed zijn. Zodat hij een leuk huisdier kan vinden die goed bij hem past.
 
 ### De liefhebbende gebruiker
 Deze gebruiker vind veel huisdieren leuk en wilt ze graag op 1 plek terug kunnen vinden. Want op deze manier kan hij snel zijn favoriete huisdieren terug kunnen vinden en zien of deze nog beschikbaar zijn voor adoptie.
