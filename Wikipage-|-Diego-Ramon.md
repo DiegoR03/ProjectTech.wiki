@@ -37,10 +37,15 @@ Fashion website
 
 ## Job stories
 
-When I want a pet, I want to easily search the specific pet, so I can have a pet which is to my liking
-When I want a pet, I want to know what I can expect of my pet, so I can choose a pet that fits to my personality
-When I want a pet, I want to filter multiple options, so I can have multiple results or even find a few specific results.
-When I want a pet, I want to make use of a simple website which follows my personal choises, so I can always find my specific choice
+### Keuzes 
+Wanneer ik een huisdier wil adopteren en ik moet een beslissing nemen, wil ik in de app een functie die het mogelijk en makkelijk maakt om een dier uit te kiezen; alleen of met iemand anders, zodat ik er zeker van kan zijn dat ik later geen spijt krijg of niet de vaardigheden heb om voor het dier te zorgen
+
+### Informatie
+Wanneer ik een huisdier wil adopteren, wil ik informatie over het huisdier kunnen vinden, zodat ik zeker weet dat ik goed voor het dier kan zorgen en zodt ik goed ben voorbereid op het dier.
+
+### Meerdere dieren
+Wanneer ik nog een huisdier wil adopteren, wil ik in de app een functie zodat ik kan zien welke dieren 'compatible' zijn met mijn huidige huisdier, zodat ik zeker weet dat mijn huisdieren met elkaar om kunnen gaan en niet ruzie krijgen
+
 
 
 
