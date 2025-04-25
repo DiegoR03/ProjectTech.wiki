@@ -32,8 +32,6 @@ Fashion website
 - Filter op outfits, onderwerp, profiel, likes, tijd
 
 
-***
-
 
 ## Job stories
 
