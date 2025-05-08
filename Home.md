@@ -22,4 +22,16 @@ Adults
 
 ## Technische analyse:
 
+## Job stories:
+
+- Choosing the right pet for you 
+When I’m unsure which pet is the right match for me, I want to filter available animals by breed, age, and behaviour?, so I can select which animal is suitable for me. 
+
+- Viewing a pets profile 
+When I come across a pet that interests me, I want to view photos, videos, and a profile, so I can understand its behaviour/ rate its appearance before arranging a visit.
+
+- Saving pets 
+When I’m looking for a pet but not ready to commit yet, I want to save pets to a “Favorites” list, so I can find them easily and compare them later.
+
+
 
