@@ -37,4 +37,15 @@ When I come across a pet that interests me, I want to view photos, videos, and a
 When I’m looking for a pet but not ready to commit yet, I want to save pets to a “Favorites” list, so I can find them easily and compare them later.
 
 
+## Coding Standards
+* Camel Case
+* Engels
+* Single quote
+* Punt komma's gebruiken
+* Comments toevoegen
+* boolean gebruik werkwoord (voorbeeld = isEating)
+* Gitflow, geef duidelijke updates wat je pushed
+* Standaard samantisch HTML/CSS
+
+
 
