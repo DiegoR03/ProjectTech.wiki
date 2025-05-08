@@ -44,8 +44,13 @@ When I’m looking for a pet but not ready to commit yet, I want to save pets to
 * Punt komma's gebruiken
 * Comments toevoegen
 * boolean gebruik werkwoord (voorbeeld = isEating)
+* function gebruik ook werkwoord (voorbeeld = loadHome)
 * Gitflow, geef duidelijke updates wat je pushed
 * Standaard samantisch HTML/CSS
+* File namen, wees consistent en gebruik underscores, root namen van kleuren
+
+
+
 
 
 
