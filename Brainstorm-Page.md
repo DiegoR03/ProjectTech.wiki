@@ -54,3 +54,18 @@ Eigen vakantie samenstellen
 - Wil je ver of dichtbij? 
 - Rondreizen of op een plek blijven?
 - Rustig of intensieve activiteiten?
+
+Hoe kies ik mijn vakantie land?? 
+- Activiteiten 
+- Ver of dichtbij??
+- Lang of kort??
+- Is het kind vriendelijk?
+Op basis van de informatie  ideeën voorstellen
+
+
+Beste restaurants per plek / stad 
+- Filteren op ontbijt, lunch, drankjes 
+- Zelfs op doelgroep, sfeer etc??
+- Waarom gebruiken? Google overspoeld 
+- Opslaan en reserveren 
+Google maps kan overweldigend zijn vandaar deze oplossing!
