@@ -76,6 +76,6 @@ Het doel van matchlogica is om dieren te rangschikken of selecteren op basis van
 | Implementatie          | Gemiddeld        | Eenvoudig    |
 | Flexibiliteit          | Hoog             | Laag         |
 | Aanbevelingen mogelijk| Ja               | Nee          |
-| Gebruikerservaring     | Persoonlijk      | Strikt       |
+| Gebruikerservaring     | Flexibel | Strikt       |
 
 
