@@ -3,10 +3,10 @@
 ## Concept: 
 Pet adoption website
 
-## Doelgroep: 
+## Audience: 
 Adults
 
-## Gebruikersbelangen:
+## User interests:
 ### Must
 * Environment
 * Age
