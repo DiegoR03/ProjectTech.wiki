@@ -45,6 +45,31 @@ Wanneer ik een huisdier wil adopteren, wil ik informatie over het huisdier kunne
 Wanneer ik nog een huisdier wil adopteren, wil ik in de app een functie zodat ik kan zien welke dieren 'compatible' zijn met mijn huidige huisdier, zodat ik zeker weet dat mijn huisdieren met elkaar om kunnen gaan en niet ruzie krijgen
 
 
+## Wireframes
+
+### Register Pagina
+#### Desktop
+<p float="left">
+  <img src=https://media.discordapp.net/attachments/919681657852801135/1370326809761021982/Desktop_Wireframe_-_Register.png?ex=681f17ca&is=681dc64a&hm=4e2b5a1db6394578158d7fda2de41bb660bd9ffd0f93d483bc5e6c6a60f51e97&=&format=webp&quality=lossless&width=1603&height=902 width= 890 height = auto/>
+</p>
+
+#### Mobile
+<p float="left">
+  <img src=https://media.discordapp.net/attachments/919681657852801135/1370326810931499028/iPhone_-_Frame_-_Log_in.png?ex=681f17cb&is=681dc64b&hm=a6a0058bac320cabbfea12af84fa613b50bb51bd493fb96c6d147e883f300475&=&format=webp&quality=lossless&width=416&height=902 width= auto height = 500 />
+</p>
+
+
+### Login Pagina
+#### Desktop
+<p float="left">
+  <img src=https://media.discordapp.net/attachments/919681657852801135/1370326807923916820/Desktop_Wireframe_-_Log_in.png?ex=681f17ca&is=681dc64a&hm=abd41c09a28be94f9887d3c6d3995f890c6b5f09c6e74518c3c683ed224184a4&=&format=webp&quality=lossless&width=1603&height=902 width= 890 height = auto/>
+</p>
+
+#### Mobile
+<p float="left">
+  <img src=https://media.discordapp.net/attachments/919681657852801135/1370326806057455726/iPhone_-_Frame_-_Register.png?ex=681f17ca&is=681dc64a&hm=1f34412cf395371415c8f6c1fd9989abd63f4e911b1978771db362dcdcadd7be&=&format=webp&quality=lossless&width=416&height=902 width= auto height = 500 />
+</p>
+
 
 
 
