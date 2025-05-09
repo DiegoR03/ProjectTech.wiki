@@ -49,6 +49,9 @@ When I’m looking for a pet but not ready to commit yet, I want to save pets to
 * Standaard samantisch HTML/CSS
 * File namen, wees consistent en gebruik underscores, root namen van kleuren
 
+## Figma Link
+https://www.figma.com/design/jmdUsETSxNEe4IkVXrW1Cl/ProjectTech---Team2?node-id=0-1&t=I3cECRXZtMKmqXXe-1
+
 
 
 
