@@ -21,6 +21,11 @@ De gebruiker moet kunnen inloggen op hun gemaakte account. Via `MongoDB` kunnen 
 
 Het moet een simpele pagina zijn met niet veel verschillende elementen zodat gebruikers meteen weten dat ze hier moeten inloggen.
 
+## Zoekprofiel
+Naast het creëren van een normale gebruikers profiel, kan je tijdens het zoeken voor een dier ook een `Zoekprofiel` maken. Hier kan je aangeven welk dier je wilt zonder dat je je hele eigen account moet aanpassen op jouw keuzes.
+Dit account kan je maken op de zoek pagina.
+Dus je hebt straks een `Gebruikersprofiel` EN een `Zoekprofiel`
+
 ## Filteren (+ wis filters)
 Tijdens het zoeken van dieren moeten mensen kunnen filteren zodat hun resultaten meer zijn gebasseerd op wat zij nodig hebben/willen. Mensen willen vaak specifieke dieren in specifieke omstandigheden, dus willen wij mensen de optie geven om meerdere keuzes te maken.
 
