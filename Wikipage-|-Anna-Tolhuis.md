@@ -15,3 +15,10 @@ Deze gebruikers zijn opzoek naar een huisdier dat past bij hun drukke gezin en w
 
 ### De gebruiker die wat wilt delen
 Deze gebruiker heeft net een nieuw nestje met kittens gekregen, en wilt zorgen dat zij een thuis krijgen door dit op een gemakkelijke manier te kunnen delen met eigenschappen foto's etc. Zo hoopt deze gebruiker dat andere gebruikers deze kittens een veilig huisje kunnen vinden.
+
+## Wire frames (Detail pagina)
+Op deze pagina kan de bezoeker uiteindelijk meer informatie krijgen over het dier, om zo te kunnen zien of het dier wel echt geschikt is voor hun. Dit is in verschillende stijlen uitgewerkt te zien op de gezamenlijke figma pagina. 
+
+## Styling
+We willen een vrolijke en zachte uitstraling gaan geven aan onze matching site, omdat we dit toepasselijk vinden voor het adopteren van huisdieren. 
+
