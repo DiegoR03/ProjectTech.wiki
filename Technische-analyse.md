@@ -9,13 +9,8 @@ Een website waarop gebruikers dieren kunnen zoeken die passen bij hun voorkeuren
 
 ### Optie A: Zelf backend bouwen
 - Gebruik **Node.js** met **Express.js**.
-- Zet een database op met **MongoDB** of **PostgreSQL**.
-- Voorzie de volgende REST API-routes:
-  - `GET /dieren` – lijst van dieren, met filters via query parameters
-  - `GET /dieren/:id` – details van één dier
-  - `POST /dieren` – nieuw dier toevoegen
-  - `PUT /dieren/:id` – dier aanpassen
-  - `DELETE /dieren/:id` – dier verwijderen
+- Zet een database op met **MongoDB** 
+
 
 ### Optie B: Externe dieren-API integreren
 - Gebruik een bestaande API, zoals:
