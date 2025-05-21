@@ -22,3 +22,12 @@ Op deze pagina kan de bezoeker uiteindelijk meer informatie krijgen over het die
 ## Styling
 We willen een vrolijke en zachte uitstraling gaan geven aan onze matching site, omdat we dit toepasselijk vinden voor het adopteren van huisdieren. 
 
+## Fave page
+Voor de favoriete pagina willen we gebruik maken van de search filter functie, omdat dit in onze browse pagina dit door te veel moet zoeken en bij de favorieten wordt dit op een kleinere schaal gedaan. Hieraan heb ik gewerkt eerst met de Basis en daarna met de API.
+
+### Basis
+Voor de basis heb ik eerst zelf een paar verzonnen dieren neer gezet om te kijken of ik de search functie kon laten werken zonder gekke dingen en foutmeldingen. Dit ging heel goed aangezien het ook eigenlijk maar 2 regels coden is waarin je gebruik maakt van een array die kijkt naar de kenmerken waar je op kan zoeken. Voor mijn voorbeeld heb ik naam gedaan en type dier, zoals bijvoorbeeld hond.
+
+### Met de API
+Omdat het in de favoriete pagina komt is het meer dan alleen de API waar het aan vast moet komen te zitten het moet ook linken aan de gebruiker en zijn gekozen favoriete. Met een beetje hulp van ChatGPT begreep ik hoe ik dit kon doen en dat er 2 manieren voor waren. De beste manier voor ons was de wat uitgebreidere manier, omdat dit dan niet in conflict komt met de andere functies die gebruik maken van de API. 
+
