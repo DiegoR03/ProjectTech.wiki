@@ -22,6 +22,22 @@ Op deze pagina kan de bezoeker uiteindelijk meer informatie krijgen over het die
 ## Styling
 We willen een vrolijke en zachte uitstraling gaan geven aan onze matching site, omdat we dit toepasselijk vinden voor het adopteren van huisdieren. 
 
+### Naam en visie
+Naam: PetMatch
+Slogan: “find your purr-fect match with pet match!”
+Visie: “Discover your ideal pet companion through our tailored matching algorithm that considers your lifestyle and preferences.”
+Misie: “At PetMatch, we simplify pet adoption by connecting you with your ideal furry friend through a smart, personalized platform. Together, we create joyful, lasting relationships while giving shelter animals the loving homes they deserve.”
+
+### Kleuren en vormgeving
+Kleuren:
+* Paars/ Blauw: #90A5EC
+* Oranje: #F47429
+* Zwart: #645D5D
+* Wit: #EAEAEA
+
+Vormgeving:
+Ronde vormen voor een zachtere uitstraling. Simpel en strak om de dieren nar voren te laten komen en gebruik maken van dierlijke elementen. Ook simpel en strak om bij onze volwassene doelgroep aan te sluiten.
+
 ## Fave page
 Voor de favoriete pagina willen we gebruik maken van de search filter functie, omdat dit in onze browse pagina dit door te veel moet zoeken en bij de favorieten wordt dit op een kleinere schaal gedaan. Hieraan heb ik gewerkt eerst met de Basis en daarna met de API.
 
