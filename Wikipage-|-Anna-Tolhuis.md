@@ -23,10 +23,10 @@ Op deze pagina kan de bezoeker uiteindelijk meer informatie krijgen over het die
 We willen een vrolijke en zachte uitstraling gaan geven aan onze matching site, omdat we dit toepasselijk vinden voor het adopteren van huisdieren. 
 
 ### Naam en visie
-Naam: PetMatch
-Slogan: “find your purr-fect match with pet match!”
-Visie: “Discover your ideal pet companion through our tailored matching algorithm that considers your lifestyle and preferences.”
-Misie: “At PetMatch, we simplify pet adoption by connecting you with your ideal furry friend through a smart, personalized platform. Together, we create joyful, lasting relationships while giving shelter animals the loving homes they deserve.”
+* Naam: PetMatch
+* Slogan: “find your purr-fect match with pet match!”
+* Visie: “Discover your ideal pet companion through our tailored matching algorithm that considers your lifestyle and preferences.”
+* Misie: “At PetMatch, we simplify pet adoption by connecting you with your ideal furry friend through a smart, personalized platform. Together, we create joyful, lasting relationships while giving shelter animals the loving homes they deserve.”
 
 ### Kleuren en vormgeving
 Kleuren:
