@@ -38,8 +38,8 @@ Kleuren:
 Vormgeving:
 Ronde vormen voor een zachtere uitstraling. Simpel en strak om de dieren nar voren te laten komen en gebruik maken van dierlijke elementen. Ook simpel en strak om bij onze volwassene doelgroep aan te sluiten.
 
-### Logo
-logo moet een uitstraling hebben die past bij de site. Hierin willen we dierlijke elementen terug laten komen zoals bijvoorbeeld: poot afdrukjes, halsbandjes, dieren, snorharen, botjes, ect.
+## Detail page
+Om de detail pagina voor 1 dier te krijgen maak ik gebruik van het aanroepen van :id in mijn code's dit roept dan bij de vieuw het specifieken dier aan. Om dit werkende te krijgen via de browse moet dit met <a href="/detail/<%= pet.id %>"> inplaats van id, omdat dit anders letterlijk linkt naar een lege pagina inplaats van het aan geklikte dier. Ik liep hier in vast, maar heb dus uiteindelijk dit als de oplossing gevonden in wat ik fout deed.
 
 ## Fave page
 Voor de favoriete pagina willen we gebruik maken van de search filter functie, omdat dit in onze browse pagina dit door te veel moet zoeken en bij de favorieten wordt dit op een kleinere schaal gedaan. Hieraan heb ik gewerkt eerst met de Basis en daarna met de API.
@@ -48,7 +48,7 @@ Voor de favoriete pagina willen we gebruik maken van de search filter functie, o
 Voor de basis heb ik eerst zelf een paar verzonnen dieren neer gezet om te kijken of ik de search functie kon laten werken zonder gekke dingen en foutmeldingen. Dit ging heel goed aangezien het ook eigenlijk maar 2 regels coden is waarin je gebruik maakt van een array die kijkt naar de kenmerken waar je op kan zoeken. Voor mijn voorbeeld heb ik naam gedaan en type dier, zoals bijvoorbeeld hond.
 
 ### Met de API
-Omdat het in de favoriete pagina komt is het meer dan alleen de API waar het aan vast moet komen te zitten het moet ook linken aan de gebruiker en zijn gekozen favoriete. Met een beetje hulp van ChatGPT begreep ik hoe ik dit kon doen en dat er 2 manieren voor waren. De beste manier voor ons was de wat uitgebreidere manier, omdat dit dan niet in conflict komt met de andere functies die gebruik maken van de API. 
+Omdat het in de favoriete pagina komt is het meer dan alleen de API waar het aan vast moet komen te zitten het moet ook linken aan de gebruiker en zijn gekozen favoriete. Met een beetje hulp van ChatGPT begreep ik hoe ik dit kon doen en dat er 2 manieren voor waren. De beste manier voor ons was de wat uitgebreidere manier, omdat dit dan niet in conflict komt met de andere functies die gebruik maken van de API.
 
 ## feedback
 ### feedback sessie 1
