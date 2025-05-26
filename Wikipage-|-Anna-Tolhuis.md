@@ -23,7 +23,7 @@ Op deze pagina kan de bezoeker uiteindelijk meer informatie krijgen over het die
 We willen een vrolijke en zachte uitstraling gaan geven aan onze matching site, omdat we dit toepasselijk vinden voor het adopteren van huisdieren. 
 
 ### Naam en visie
-* Naam: PetMatch
+* Naam: PetMatch of PetLink
 * Slogan: “find your purr-fect match with pet match!”
 * Visie: “Discover your ideal pet companion through our tailored matching algorithm that considers your lifestyle and preferences.”
 * Misie: “At PetMatch, we simplify pet adoption by connecting you with your ideal furry friend through a smart, personalized platform. Together, we create joyful, lasting relationships while giving shelter animals the loving homes they deserve.”
@@ -38,6 +38,9 @@ Kleuren:
 Vormgeving:
 Ronde vormen voor een zachtere uitstraling. Simpel en strak om de dieren nar voren te laten komen en gebruik maken van dierlijke elementen. Ook simpel en strak om bij onze volwassene doelgroep aan te sluiten.
 
+### Logo
+logo moet een uitstraling hebben die past bij de site. Hierin willen we dierlijke elementen terug laten komen zoals bijvoorbeeld: poot afdrukjes, halsbandjes, dieren, snorharen, botjes, ect.
+
 ## Fave page
 Voor de favoriete pagina willen we gebruik maken van de search filter functie, omdat dit in onze browse pagina dit door te veel moet zoeken en bij de favorieten wordt dit op een kleinere schaal gedaan. Hieraan heb ik gewerkt eerst met de Basis en daarna met de API.
 
@@ -46,4 +49,11 @@ Voor de basis heb ik eerst zelf een paar verzonnen dieren neer gezet om te kijke
 
 ### Met de API
 Omdat het in de favoriete pagina komt is het meer dan alleen de API waar het aan vast moet komen te zitten het moet ook linken aan de gebruiker en zijn gekozen favoriete. Met een beetje hulp van ChatGPT begreep ik hoe ik dit kon doen en dat er 2 manieren voor waren. De beste manier voor ons was de wat uitgebreidere manier, omdat dit dan niet in conflict komt met de andere functies die gebruik maken van de API. 
+
+## feedback
+### feedback sessie 1
+hou je ontwerp consistent en zorg dat kleuren goed zichtbaar zijn pas dit zo nodig aan.
+
+### feedback sessie 2
+Zorg dat jullie weten wat belangrijk is en doe dit eerst voor jullie allemaal extra's gaan toepassen.
 
