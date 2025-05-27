@@ -45,6 +45,9 @@ Om de detail pagina voor 1 dier te krijgen maak ik gebruik van het aanroepen van
 ### De styling
 Ik vond het belangrijk om de trait list op basis van de filters boven in te zetten, omdat gebruikers dan de basis traits van de dieren kunnen zien. Ook leek het mij handig om hierbij door te linken naar soort gelijken dieren met deze filters, maar dat wil ik nog verder gaan onderzoeken. 
 
+### Waarin ik vast liep
+Elk dier heeft een omschrijving maar hier van krijg ik een minimale omschrijving van ongeveer 100 leestekens. Hierdoor wordt de tekst af gekapt alsof het een klein voorproef tekstje is. Dit wil ik uiteraard liever niet want het is onderdeel van een detail pagina, een pagina waar de gebruiker juist alle beschikbare informatie over het dier zou moeten kunnen vinden. 
+
 ## Fave page
 Voor de favoriete pagina willen we gebruik maken van de search filter functie, omdat dit in onze browse pagina dit door te veel moet zoeken en bij de favorieten wordt dit op een kleinere schaal gedaan. Hieraan heb ik gewerkt eerst met de Basis en daarna met de API.
 
