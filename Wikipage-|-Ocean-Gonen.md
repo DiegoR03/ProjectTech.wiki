@@ -1,4 +1,4 @@
-Hier komt het werk van Ocean Gonen
+# Week 1:
 
 ## Job stories:
 
@@ -16,3 +16,31 @@ zodat ik er zeker van ben dat ik het dier de juiste zorg kan bieden en het een g
 Wanneer ik een tweede of derde huisdier wil adopteren,
 wil ik kunnen filteren op dieren die specifieke gedragskenmerken of behoeften hebben die passen bij mijn ervaring met huisdieren,
 zodat ik zeker weet dat het nieuwe huisdier goed in mijn bestaande situatie past en ik het juiste niveau van zorg kan bieden.
+
+# Week 2:
+- De Petfinder API onderzocht. Ik heb gekeken naar welke endpoints beschikbaar zijn, hoe authenticatie werkt via OAuth2 en wat de limieten en vereisten van de API zijn.
+- Een eerste schets en wireframe gemaakt voor de Browse pagina, inclusief lay-outopties voor het tonen van dierenkaarten met afbeelding, naam en kerninformatie. Ik had de keuze om dit als lijstweergave of gridweergave te doen; ik koos voor grid voor visuele aantrekkelijkheid.
+
+# Week 3:
+- De API succesvol verbonden met het project door gebruik te maken van `fetch()` met een gegenereerde token.
+- Filtering geïmplementeerd op de Browse pagina. Hierbij heb ik de parameters van de API (zoals type, size, age) gekoppeld aan UI-elementen (zoals dropdowns). Andere opties die ik overwogen waren sliders en checkboxes, maar dropdowns boden de meest directe controle voor nu.
+
+# Week 4:
+- Verbonden met MongoDB om gebruikersdata zoals favorieten en profielinformatie op te slaan. Hiervoor gebruikte ik `express-session` en `mongodb` driver in Node.js.
+- Paginatie toegevoegd op de Browse pagina door API-aanvragen in batches op te halen en lokaal in sessie op te slaan. Ik had ook kunnen kiezen voor dynamisch laden met infinite scroll, maar koos voor paginatie vanwege controle en betrouwbaarheid.
+
+# Week 5:
+- De Search Form pagina ontworpen als multi-step wizard. Elke stap stelt een vraag aan de gebruiker. Ik heb dit gedaan met server-side rendering en sessie-opslag voor het bewaren van antwoorden. Overwogen opties waren client-side localStorage of query parameters, maar sessions gaven meer controle.
+
+# Week 6:
+- De results-search-form pagina ontworpen. Hier worden alle antwoorden van de gebruiker overzichtelijk weergegeven en kunnen ze bewerkt worden. Ik maakte onderscheid tussen een statische weergave en een edit-modus met radio buttons.
+
+# Week 7:
+- De Find My Match pagina ontworpen, waarbij de resultaten van het algoritme in kaarten worden weergegeven.
+- Een persoonlijk match-algoritme geschreven dat meerdere factoren weegt (zoals woonsituatie, activiteit, voorkeuren). Ik had ook een externe ML-oplossing kunnen verkennen, maar koos voor een transparante, zelfgeschreven aanpak voor maximale controle.
+
+# Week 8:
+
+# Week 9:
+
+# Week 10:
