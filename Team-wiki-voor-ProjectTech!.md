@@ -6,14 +6,14 @@
 * Anna Tolhuis
 * Xavannah Baars 
 
-## 1.2 Teamleden
+## 1.2 Rolverdeling
 * Diego Ramón Schluter - Backend Developer 
 * Ocean Gonen - Backend Developer 
 * Anna Tolhuis - Frontend en Backend Developer 
 * Xavannah Baars - Frontend Developer 
 
-
 # 2. Concept
+## 2.1 Het concept 
 ### Must
 * Environment
 * Age
