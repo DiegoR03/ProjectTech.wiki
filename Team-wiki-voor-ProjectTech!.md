@@ -1,21 +1,19 @@
-# Team wiki voor ProjectTech!
+# 1. Algemene Informatie
 
-## 1. Algemene Informatie
-
-### 1.1 Teamleden
+## 1.1 Teamleden
 * Diego Ramón Schluter
 * Ocean Gonen
 * Anna Tolhuis
 * Xavannah Baars 
 
-### 1.2 Teamleden
+## 1.2 Teamleden
 * Diego Ramón Schluter - Backend Developer 
 * Ocean Gonen - Backend Developer 
 * Anna Tolhuis - Frontend en Backend Developer 
 * Xavannah Baars - Frontend Developer 
 
 
-## 2. Concept
+# 2. Concept
 ### Must
 * Environment
 * Age
