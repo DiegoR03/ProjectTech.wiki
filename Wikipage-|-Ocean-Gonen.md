@@ -18,8 +18,12 @@ wil ik kunnen filteren op dieren die specifieke gedragskenmerken of behoeften he
 zodat ik zeker weet dat het nieuwe huisdier goed in mijn bestaande situatie past en ik het juiste niveau van zorg kan bieden.
 
 # Week 2:
-- De Petfinder API onderzocht. Ik heb gekeken naar welke endpoints beschikbaar zijn, hoe authenticatie werkt via OAuth2 en wat de limieten en vereisten van de API zijn.
-- Een eerste schets en wireframe gemaakt voor de Browse pagina, inclusief lay-outopties voor het tonen van dierenkaarten met afbeelding, naam en kerninformatie. Ik had de keuze om dit als lijstweergave of gridweergave te doen; ik koos voor grid voor visuele aantrekkelijkheid.
+
+## API
+De Petfinder API onderzocht. Ik heb gekeken naar welke endpoints beschikbaar zijn, hoe authenticatie werkt via OAuth2 en wat de limieten en vereisten van de API zijn.
+
+## Browse page
+Een eerste schets en wireframe gemaakt voor de Browse pagina, inclusief lay-outopties voor het tonen van dierenkaarten met afbeelding, naam en kerninformatie. Ik had de keuze om dit als lijstweergave of gridweergave te doen; ik koos voor grid voor visuele aantrekkelijkheid.
 
 # Week 3:
 - De API succesvol verbonden met het project door gebruik te maken van `fetch()` met een gegenereerde token.
