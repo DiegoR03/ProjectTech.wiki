@@ -1,12 +1,21 @@
-# Welcome to the ProjectTech wiki!
+# Team wiki voor ProjectTech!
 
-## Concept: 
-Pet adoption website
+## 1. Algemene Informatie
 
-## Audience: 
-Adults
+### 1.1 Teamleden
+Diego Ramón Schluter
+Ocean Gonen
+Anna Tolhuis
+Xavannah Baars 
 
-## User interests:
+### 1.2 Teamleden
+Diego Ramón Schluter - Backend Developer 
+Ocean Gonen - Backend Developer 
+Anna Tolhuis - Frontend en Backend Developer 
+Xavannah Baars - Frontend Developer 
+
+
+## 2. Concept
 ### Must
 * Environment
 * Age
