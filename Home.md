@@ -3,16 +3,16 @@
 ## 1. Algemene Informatie
 
 ### 1.1 Teamleden
-Diego Ramón Schluter
-Ocean Gonen
-Anna Tolhuis
-Xavannah Baars 
+* Diego Ramón Schluter
+* Ocean Gonen
+* Anna Tolhuis
+* Xavannah Baars 
 
 ### 1.2 Teamleden
-Diego Ramón Schluter - Backend Developer 
-Ocean Gonen - Backend Developer 
-Anna Tolhuis - Frontend en Backend Developer 
-Xavannah Baars - Frontend Developer 
+* Diego Ramón Schluter - Backend Developer 
+* Ocean Gonen - Backend Developer 
+* Anna Tolhuis - Frontend en Backend Developer 
+* Xavannah Baars - Frontend Developer 
 
 
 ## 2. Concept
