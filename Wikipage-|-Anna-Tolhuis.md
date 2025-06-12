@@ -74,3 +74,8 @@ hou je ontwerp consistent en zorg dat kleuren goed zichtbaar zijn pas dit zo nod
 ### feedback sessie 2
 Zorg dat jullie weten wat belangrijk is en doe dit eerst voor jullie allemaal extra's gaan toepassen.
 
+### feedback sessie 3
+Ons eerste feedback was dat onze buttons op de account pagina niet duidelijk naar voren kwamen dit maakte de gebruikers ervaring minder prettig.
+
+Onze tweede feedback was dat het zoek profiel onderdeel gebruikers vriendelijker moest, omdat deze op het moment gewoon te lang is en er geen bevestiging button aanwezig was. Als tip kregen wij hier voor om het te houden bij ongeveer 5 vragen en het toevoegen van een bevestig mijn keuze bij elke vraag. Zo is ook de pagina waar je al je keuzes kan aanpassen overbodig en levert het een prettigere ervaring.
+
