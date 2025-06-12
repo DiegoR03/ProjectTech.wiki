@@ -50,24 +50,23 @@ Wanneer ik nog een huisdier wil adopteren, wil ik in de app een functie zodat ik
 ### Register Pagina
 #### Desktop
 <p float="left">
-  <img src=https://media.discordapp.net/attachments/919681657852801135/1370326809761021982/Desktop_Wireframe_-_Register.png?ex=681f17ca&is=681dc64a&hm=4e2b5a1db6394578158d7fda2de41bb660bd9ffd0f93d483bc5e6c6a60f51e97&=&format=webp&quality=lossless&width=1603&height=902 width= 890 height = auto/>
+  <img src=https://github.com/user-attachments/assets/e8a1b3b0-fd3a-4279-9596-b30c6209e3a7 width= 490 height = auto/>
 </p>
 
 #### Mobile
 <p float="left">
-  <img src=https://media.discordapp.net/attachments/919681657852801135/1370326810931499028/iPhone_-_Frame_-_Log_in.png?ex=681f17cb&is=681dc64b&hm=a6a0058bac320cabbfea12af84fa613b50bb51bd493fb96c6d147e883f300475&=&format=webp&quality=lossless&width=416&height=902 width= auto height = 500 />
+  <img src=https://github.com/user-attachments/assets/997fd7e9-8e95-490c-962b-2f48e4994194 width= 490 height = auto/>
 </p>
-
 
 ### Login Pagina
 #### Desktop
 <p float="left">
-  <img src=https://media.discordapp.net/attachments/919681657852801135/1370326807923916820/Desktop_Wireframe_-_Log_in.png?ex=681f17ca&is=681dc64a&hm=abd41c09a28be94f9887d3c6d3995f890c6b5f09c6e74518c3c683ed224184a4&=&format=webp&quality=lossless&width=1603&height=902 width= 890 height = auto/>
+  <img src=https://github.com/user-attachments/assets/61515765-78b8-467e-9d6e-6d1420b346cb width= 490 height = auto/>
 </p>
 
 #### Mobile
 <p float="left">
-  <img src=https://media.discordapp.net/attachments/919681657852801135/1370326806057455726/iPhone_-_Frame_-_Register.png?ex=681f17ca&is=681dc64a&hm=1f34412cf395371415c8f6c1fd9989abd63f4e911b1978771db362dcdcadd7be&=&format=webp&quality=lossless&width=416&height=902 width= auto height = 500 />
+  <img src=https://github.com/user-attachments/assets/069333c1-4d6f-4d9b-8a0b-14ecd2092fa6 width = 200 height = auto/>
 </p>
 
 
