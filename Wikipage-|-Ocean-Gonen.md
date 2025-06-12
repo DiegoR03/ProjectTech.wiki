@@ -44,6 +44,8 @@ Een eerste schets en wireframe gemaakt voor de Browse pagina, inclusief lay-outo
 - Een persoonlijk match-algoritme geschreven dat meerdere factoren weegt (zoals woonsituatie, activiteit, voorkeuren). Ik had ook een externe ML-oplossing kunnen verkennen, maar koos voor een transparante, zelfgeschreven aanpak voor maximale controle.
 
 # Week 8:
+- De feedback op het zoekprofiel formulier verwerkt door het aantal vragen in te korten. Ik heb dus de accuraatheid van de Find my Match gecompromeerd voor een vlottere user experience. 
+- 
 
 # Week 9:
 
