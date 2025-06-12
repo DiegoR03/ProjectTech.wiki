@@ -2,6 +2,16 @@
 
 Hierin komen alle onderdelen van mijn ontwerp keuzes, proces en leermomenten, om mijn groei tijdens dit vak te documenteren.
 
+## Brainstorm
+Matching site voor bakken:
+Op deze site kunnen mensen recepten delen voor al hun zelfgemaakte sweat treats. Op hun voorkeuren kunnen de mensen aan elkaar gekoppeld worden en zo ook tips en tricks delen.
+
+Musea matchen:
+Op deze site kunnen gebruikers hun perfecte match vinden op gebied van musea, maar ook een buddy vinden om samen naar dat musea toe te gaan.
+
+Winkel matchen:
+Op deze site kunnen gebruikers op gebied van kleding stijl hun beste winkel matches vinden en andere gebruikers met dezelfde stijl om zo samen een leuk dagje winkelen te plannen.
+
 ## Job story's
 
 ### De oudere gebruiker
