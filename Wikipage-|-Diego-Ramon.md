@@ -55,7 +55,7 @@ Wanneer ik nog een huisdier wil adopteren, wil ik in de app een functie zodat ik
 
 #### Mobile
 <p float="left">
-  <img src=https://github.com/user-attachments/assets/997fd7e9-8e95-490c-962b-2f48e4994194 width= 490 height = auto/>
+  <img src=https://github.com/user-attachments/assets/997fd7e9-8e95-490c-962b-2f48e4994194 width= 200 height = auto/>
 </p>
 
 ### Login Pagina
