@@ -81,4 +81,4 @@ Onze tweede feedback was dat het zoek profiel onderdeel gebruikers vriendelijker
 
 ## Nieuwe technieken die ik heb geleerd
 ### Short cuts
-Ik heb een verschillend aantal short cuts geleerd door het kijken van tutorials gericht op waar ik mee bezig was. Dit vind ik persoonlijk erg handig want dit scheelt veel schrijf werk.
+Ik heb een verschillend aantal short cuts geleerd door het kijken van tutorials gericht op waar ik mee bezig was. Dit vind ik persoonlijk erg handig want dit scheelt veel schrijf werk. bijvoorbeeld li*4 maakt 4 list items voor je in 1x. ul.list maakt een ul met als class list. Dit wist ik niet tot ik me dus wat meer er in ben gaan verdiepen.
