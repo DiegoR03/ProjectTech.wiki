@@ -79,3 +79,6 @@ Ons eerste feedback was dat onze buttons op de account pagina niet duidelijk naa
 
 Onze tweede feedback was dat het zoek profiel onderdeel gebruikers vriendelijker moest, omdat deze op het moment gewoon te lang is en er geen bevestiging button aanwezig was. Als tip kregen wij hier voor om het te houden bij ongeveer 5 vragen en het toevoegen van een bevestig mijn keuze bij elke vraag. Zo is ook de pagina waar je al je keuzes kan aanpassen overbodig en levert het een prettigere ervaring.
 
+## Nieuwe technieken die ik heb geleerd
+### Short cuts
+Ik heb een verschillend aantal short cuts geleerd door het kijken van tutorials gericht op waar ik mee bezig was. Dit vind ik persoonlijk erg handig want dit scheelt veel schrijf werk.
