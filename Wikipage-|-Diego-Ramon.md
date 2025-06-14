@@ -2,30 +2,30 @@
 
 ## Ideeën:
 
-### Cake website
+#### Cake website
 - Deel cake recepten met andere mensen
 - Zoek andere recepten op
 - Filter op smaak, kleur, aantal personen, tijd
 
-### Reis website
+#### Reis website
 - Deel reizen met andere mensen
 - Deel activiteiten
 - Zoek reizen op
 - Zoek reis groepen op
 - Filter op afstand, budget, aantal personen, periode, activiteiten
 
-### Alle Recepten website
+#### Alle Recepten website
 - Deel recepten met andere mensen
 - Zoek andere recepten op
 - Filter op smaak, aantal personen, tijd, ontbijt/lunch/diner
 
-### Muziek website
+#### Muziek website
 - Deel nummers met andere mensen
 - Zoek muziek nummers op
 - Filter op tijd, streams, onderwerp, upload tijd
 - Maak met andere mensen een playlist
 
-### Fashion website
+#### Fashion website
 - Deel outfits of losse kleding stukken met elkaar
 - Zoek verschillende onderwerpen of soorten kleding
 - Zoek een specifiek profiel
@@ -104,7 +104,27 @@ Naast het feit dat mensen terug kunnen kijken naar hun recente dieren willen wij
 #### Post a pet
 Één van de belangrijkste functies van onze websites is dat jij jouw dieren ook kan uploaden naar de website. Op de account pagina hebben wij een section aangemaakt waar jij jouw dier kan uploaden met alle specifieke informatie die je op de website kan gebruiken. De informatie wordt doormiddel van een .post(post-a-pet) geupload naar MongoDB in de customPets collection. Deze custom pets werken precies hetzelfde als de pets uit de API, met dezelfde informatie en ID tag. Omdat zij dezelfde informatie delen als de API dieren, kunnen ze dus ook worden laten zien op de detail pagina.
 
-Naast het feit dat jij deze dieren kan uplaoden, kan jij ze ook zien in de MyInfo section onder de MyPets header op de account pagina. Hier zie jij al jouw dieren in een kort maar krachtig overzicht.
+Naast het feit dat jij deze dieren kan uploaden, kan jij ze ook zien in de MyInfo section onder de MyPets header op de account pagina. Hier zie jij al jouw dieren in een kort maar krachtig overzicht.
+
+
+## Per week
+
+### Week 3
+
+### Week 4
+
+### Week 5
+
+### Week 6
+
+### Week 7
+
+### Week 8
+
+### Week 9
+
+### Week 10
+
 
 
 
