@@ -69,6 +69,44 @@ Wanneer ik nog een huisdier wil adopteren, wil ik in de app een functie zodat ik
   <img src=https://github.com/user-attachments/assets/069333c1-4d6f-4d9b-8a0b-14ecd2092fa6 width = 200 height = auto/>
 </p>
 
+## Prototype ontwikkeling
+### Login/Register Page
+De eerste pagina die ik ging uitwerken was de Login pagina. Hier kunnen gebruikers inloggen met hun email-adres en hun eigen gekozen wachtwoord. Zoals hierboven te zien is ben ik begonnen met het uitwerken van wireframes voor deze pagina. Daarna ben ik begonnen met het uitwerken van de eerste EJS code waar een ‘POST’ form in zit verwerkt. Deze form checkt of de informatie die is ingevoerd overeenkomt met de data van de bestaande gebruiker; daarna wordt de gebruiker ingelogd.
+
+Ook heb ik een tweede gedeelte toegevoegd om te registreren. Hier kan de gebruiker een account aanmaken met zelf ingevulde informatie. Deze informatie wordt opgeslagen in een MongoDB collectie genaamd 'Users' doormiddel van een '/POST' en 'action=/register' functie zodat de gebruiker deze informatie weer aan kan roepen bij het inloggen.
+
+### Wachtwoord veranderen
+Nadat ik klaar was met de login pagina kwam ik er al snel achter dat mensen hun wachtwoord niet konden veranderen zonder een heel nieuw account aan te maken. Dus heb ik de styling van de login pagina gebruikt om een pagina te maken om het wachtwoord aan te passen. Als je jouw: 
+* Emailadres
+* Nieuw wachtwoord
+* Herhaling nieuw wachtwoord
+invult, dan wordt jouw wachtwoord geupdate in de MongoDB collection met een FindOne functie. Die zoekt jouw email adres op en veranderd het wachtwoord van jouw account.
+
+### Account pagina
+Eenmaal ingelogd moest een gebruiker wel een overzichtelijk maar nette pagina hebben om al hun informatie te zien. Dus heb ik de account pagina verdeeld in vijf verschillende delen:
+* My Info
+* Recently Viewed
+* Favorites
+* Post-A-Pet
+* Search Profiles
+
+#### My Info
+Als eerste ben ik begonnen met het uitwerken van de belangrijkste pagina, de My Info pagina. Op deze pagina krijg je beide informatie te zien over jou en jouw account, maar ook de dieren die jij hebt gepost op deze website. De pagina is verdeeld in een grid van 50% - 50%, zo verdeeld ik de pagina in tweeën zodat ik het profiel gedeelte links kan houden, en de dieren aan de rechter kant. Ook ik deze hele pagina een template, dus als iemand anders inlogd ziet de indeling er hetzelde uit, maar is de informatie anders.
+
+#### Recently Viewed
+Eenmaal klaar met de MyInfo pagina, wilde wij terug zien welke dieren wij, als gebruiker, hadden bekeken op de website. Zo voorkom je dat iemand een dier heeft gevonden, maar het later niet meer terug kan vinden. Hiervoor heb ik een aparte tab gemaakt waar alle recente dieren zich vinden. Om het overzichtelijk te houden, heb ik ervoor gekozen om maximaal vijf recente dieren te laten zien. Dit is mogelijk vanwege de Slice() functie.
+
+Ook worden deze recente dieren verwijderd na 120 uur (vijf dagen) zodat het niet te rommelig wordt, en zodat je niet dezelfde dieren krijgt te zien na een langere tijd inloggen. Tijdens het bekijken van een dier voeg ik een Date.now() functie toe die bijhoudt wanneer de gebruiker heeft gekeken naar het dier, daarna telt de server af en als de tijd op nul staat, dan wordt deze automatisch verwijderd.
+
+#### Favorites
+Naast het feit dat mensen terug kunnen kijken naar hun recente dieren willen wij ze ook de optie geven om dieren op te slaan als hun favorieten. Zo kunnen mensen makkelijk en snel de dieren vergelijken waar zij aan denken om te adopteren. Om een dier op te slaan klikken ze op het knopje met een hartje, zodra ze die knop inklikken word het dier opgeslagen via een ./post in MongoDB onder hun userID. Deze favorieten worden daarna laten zien op de account pagina onder Favorites.
+
+#### Post a pet
+Één van de belangrijkste functies van onze websites is dat jij jouw dieren ook kan uploaden naar de website. Op de account pagina hebben wij een section aangemaakt waar jij jouw dier kan uploaden met alle specifieke informatie die je op de website kan gebruiken. De informatie wordt doormiddel van een .post(post-a-pet) geupload naar MongoDB in de customPets collection. Deze custom pets werken precies hetzelfde als de pets uit de API, met dezelfde informatie en ID tag. Omdat zij dezelfde informatie delen als de API dieren, kunnen ze dus ook worden laten zien op de detail pagina.
+
+Naast het feit dat jij deze dieren kan uplaoden, kan jij ze ook zien in de MyInfo section onder de MyPets header op de account pagina. Hier zie jij al jouw dieren in een kort maar krachtig overzicht.
+
+
 
 
 
