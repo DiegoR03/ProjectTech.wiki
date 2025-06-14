@@ -91,21 +91,42 @@ Eenmaal ingelogd moest een gebruiker wel een overzichtelijk maar nette pagina he
 * Search Profiles
 
 #### My Info
-Als eerste ben ik begonnen met het uitwerken van de belangrijkste pagina, de My Info pagina. Op deze pagina krijg je beide informatie te zien over jou en jouw account, maar ook de dieren die jij hebt gepost op deze website. De pagina is verdeeld in een grid van 50% - 50%, zo verdeeld ik de pagina in tweeën zodat ik het profiel gedeelte links kan houden, en de dieren aan de rechter kant. Ook ik deze hele pagina een template, dus als iemand anders inlogd ziet de indeling er hetzelde uit, maar is de informatie anders.
+Als eerste ben ik begonnen met het uitwerken van de belangrijkste pagina, de My Info pagina. Op deze pagina krijg je beide informatie te zien over jou en jouw account, maar ook de dieren die jij hebt gepost op deze website. De pagina is verdeeld in een grid van `50% - 50%`, zo verdeeld ik de pagina in tweeën zodat ik het profiel gedeelte links kan houden, en de dieren aan de rechter kant. Ook ik deze hele pagina een `template`, dus als iemand anders inlogt ziet de indeling er hetzelfde uit, maar is de informatie anders.
+
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/4615d470-505e-490c-ac20-627a1e4b9726 width= 490 height = auto/>
+</p>
 
 #### Recently Viewed
-Eenmaal klaar met de MyInfo pagina, wilde wij terug zien welke dieren wij, als gebruiker, hadden bekeken op de website. Zo voorkom je dat iemand een dier heeft gevonden, maar het later niet meer terug kan vinden. Hiervoor heb ik een aparte tab gemaakt waar alle recente dieren zich vinden. Om het overzichtelijk te houden, heb ik ervoor gekozen om maximaal vijf recente dieren te laten zien. Dit is mogelijk vanwege de Slice() functie.
+Eenmaal klaar met de MyInfo pagina, wilde wij terug zien welke dieren wij, als gebruiker, hadden bekeken op de website. Zo voorkom je dat iemand een dier heeft gevonden, maar het later niet meer terug kan vinden. Hiervoor heb ik een aparte tab gemaakt waar alle `recente dieren` zich vinden. Om het overzichtelijk te houden, heb ik ervoor gekozen om `maximaal vijf recente dieren` te laten zien. Dit is mogelijk vanwege de `Slice()` functie.
 
-Ook worden deze recente dieren verwijderd na 120 uur (vijf dagen) zodat het niet te rommelig wordt, en zodat je niet dezelfde dieren krijgt te zien na een langere tijd inloggen. Tijdens het bekijken van een dier voeg ik een Date.now() functie toe die bijhoudt wanneer de gebruiker heeft gekeken naar het dier, daarna telt de server af en als de tijd op nul staat, dan wordt deze automatisch verwijderd.
+![image](https://github.com/user-attachments/assets/535cc1a5-73e2-431a-9e5e-6750cb829bfd)
+
+
+Ook worden deze recente dieren verwijderd na `120 uur (vijf dagen)` zodat het niet te rommelig wordt, en zodat je niet dezelfde dieren krijgt te zien na een langere tijd inloggen. Tijdens het bekijken van een dier voeg ik een `Date.now()` functie toe die bijhoudt wanneer de gebruiker heeft gekeken naar het dier, daarna telt de server af en als de tijd op nul staat, dan wordt deze automatisch verwijderd.
 
 #### Favorites
-Naast het feit dat mensen terug kunnen kijken naar hun recente dieren willen wij ze ook de optie geven om dieren op te slaan als hun favorieten. Zo kunnen mensen makkelijk en snel de dieren vergelijken waar zij aan denken om te adopteren. Om een dier op te slaan klikken ze op het knopje met een hartje, zodra ze die knop inklikken word het dier opgeslagen via een ./post in MongoDB onder hun userID. Deze favorieten worden daarna laten zien op de account pagina onder Favorites.
+Naast het feit dat mensen terug kunnen kijken naar hun recente dieren willen wij ze ook de optie geven om dieren op te slaan als hun favorieten. Zo kunnen mensen makkelijk en snel de dieren vergelijken waar zij aan denken om te adopteren. Om een dier op te slaan klikken ze op het knopje met een hartje, zodra ze die knop inklikken word het dier opgeslagen via een `./post` in `MongoDB` onder hun `userID`. Deze favorieten worden daarna laten zien op de `account pagina onder Favorites`.
 
 #### Post a pet
-Één van de belangrijkste functies van onze websites is dat jij jouw dieren ook kan uploaden naar de website. Op de account pagina hebben wij een section aangemaakt waar jij jouw dier kan uploaden met alle specifieke informatie die je op de website kan gebruiken. De informatie wordt doormiddel van een .post(post-a-pet) geupload naar MongoDB in de customPets collection. Deze custom pets werken precies hetzelfde als de pets uit de API, met dezelfde informatie en ID tag. Omdat zij dezelfde informatie delen als de API dieren, kunnen ze dus ook worden laten zien op de detail pagina.
+Één van de belangrijkste functies van onze websites is dat jij jouw dieren ook kan uploaden naar de website. Op de account pagina hebben wij een section aangemaakt waar jij jouw dier kan uploaden met alle specifieke informatie die je op de website kan gebruiken. De informatie wordt doormiddel van een `.post(post-a-pet)` geupload naar `MongoDB` in de `customPets` collection. Deze custom pets werken precies hetzelfde als de pets uit de API, met dezelfde informatie en `ID tag`. Omdat zij dezelfde informatie delen als de API dieren, kunnen ze dus ook worden laten zien op de detail pagina.
 
 Naast het feit dat jij deze dieren kan uploaden, kan jij ze ook zien in de MyInfo section onder de MyPets header op de account pagina. Hier zie jij al jouw dieren in een kort maar krachtig overzicht.
 
+## Feedback
+
+#### Sessie 1
+Tijdens de eerste feedback sessie konden wij gelijk onze eerste versie van een werkende website laten zien. De docenten waren onder de indruk maar gaven het volgende als feedback mee:
+
+`Houd de website consistent, er zijn veel verschillende stijlen in de pagina's. Zorg ervoor dat kleuren goed zichtbaar zijn, pas dit zo nodig aan.`
+
+Als antwoord zijn wij meteen Figma ingegaan om een standaard huisstijl te ontwikkelen. Wij begonnen met flink wat verschillende kleuren en zijn hiermee gaan testen om te kijken wat het beste leesbaar was op verschillende achtergronden. Uiteindelijk zijn wij geëindigd met een huisstijl van vier verschillende kleuren.
+
+#### Sessie 2
+
+#### Sessie 3
+
+#### Sessie 4
 
 ## Per week
 
