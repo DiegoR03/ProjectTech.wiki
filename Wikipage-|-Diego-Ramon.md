@@ -71,9 +71,17 @@ Wanneer ik nog een huisdier wil adopteren, wil ik in de app een functie zodat ik
 
 ## Prototype ontwikkeling
 ### Login/Register Page
-De eerste pagina die ik ging uitwerken was de Login pagina. Hier kunnen gebruikers inloggen met hun email-adres en hun eigen gekozen wachtwoord. Zoals hierboven te zien is ben ik begonnen met het uitwerken van wireframes voor deze pagina. Daarna ben ik begonnen met het uitwerken van de eerste EJS code waar een ‘POST’ form in zit verwerkt. Deze form checkt of de informatie die is ingevoerd overeenkomt met de data van de bestaande gebruiker; daarna wordt de gebruiker ingelogd.
+De eerste pagina die ik ging uitwerken was de Login pagina. Hier kunnen gebruikers inloggen met hun email-adres en hun eigen gekozen wachtwoord. Zoals hierboven te zien is ben ik begonnen met het uitwerken van wireframes (Zie de wireframes van eerder op deze pagina) voor deze pagina. Daarna ben ik begonnen met het uitwerken van de eerste EJS code waar een ‘POST’ form in zit verwerkt. Deze form checkt of de informatie die is ingevoerd overeenkomt met de data van de bestaande gebruiker; daarna wordt de gebruiker ingelogd.
+
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/26f6c242-b94b-47de-984b-51453111f8bc width= 490 height = auto/>
+</p>
 
 Ook heb ik een tweede gedeelte toegevoegd om te registreren. Hier kan de gebruiker een account aanmaken met zelf ingevulde informatie. Deze informatie wordt opgeslagen in een MongoDB collectie genaamd 'Users' doormiddel van een '/POST' en 'action=/register' functie zodat de gebruiker deze informatie weer aan kan roepen bij het inloggen.
+
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/3cc6ef48-940f-4585-8ea2-1a9baf41dfc7 width= 490 height = auto/>
+</p>
 
 ### Wachtwoord veranderen
 Nadat ik klaar was met de login pagina kwam ik er al snel achter dat mensen hun wachtwoord niet konden veranderen zonder een heel nieuw account aan te maken. Dus heb ik de styling van de login pagina gebruikt om een pagina te maken om het wachtwoord aan te passen. Als je jouw: 
@@ -81,6 +89,10 @@ Nadat ik klaar was met de login pagina kwam ik er al snel achter dat mensen hun 
 * Nieuw wachtwoord
 * Herhaling nieuw wachtwoord
 invult, dan wordt jouw wachtwoord geupdate in de MongoDB collection met een FindOne functie. Die zoekt jouw email adres op en veranderd het wachtwoord van jouw account.
+
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/a6a8a1c0-dd9b-4add-9968-d0f90b77b7ec width= 490 height = auto/>
+</p>
 
 ### Account pagina
 Eenmaal ingelogd moest een gebruiker wel een overzichtelijk maar nette pagina hebben om al hun informatie te zien. Dus heb ik de account pagina verdeeld in vijf verschillende delen:
@@ -100,18 +112,36 @@ Als eerste ben ik begonnen met het uitwerken van de belangrijkste pagina, de My 
 #### Recently Viewed
 Eenmaal klaar met de MyInfo pagina, wilde wij terug zien welke dieren wij, als gebruiker, hadden bekeken op de website. Zo voorkom je dat iemand een dier heeft gevonden, maar het later niet meer terug kan vinden. Hiervoor heb ik een aparte tab gemaakt waar alle `recente dieren` zich vinden. Om het overzichtelijk te houden, heb ik ervoor gekozen om `maximaal vijf recente dieren` te laten zien. Dit is mogelijk vanwege de `Slice()` functie.
 
-![image](https://github.com/user-attachments/assets/535cc1a5-73e2-431a-9e5e-6750cb829bfd)
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/535cc1a5-73e2-431a-9e5e-6750cb829bfd width= 490 height = auto/>
+</p>
 
+Ook worden deze recente dieren verwijderd na `120 uur (vijf dagen)` zodat het niet te rommelig wordt, en zodat je niet dezelfde dieren krijgt te zien na een langere tijd inloggen. Tijdens het bekijken van een dier voeg ik een `Date.now()` functie toe die bijhoudt wanneer de gebruiker heeft gekeken naar het dier, daarna telt de server af en als de tijd op nul staat, dan wordt deze automatisch verwijderd. Dit wordt berekent in miliseconden (1000), daarna omgezet naar seconden (60), dan minuten (60) en als laatste uren (120).
 
-Ook worden deze recente dieren verwijderd na `120 uur (vijf dagen)` zodat het niet te rommelig wordt, en zodat je niet dezelfde dieren krijgt te zien na een langere tijd inloggen. Tijdens het bekijken van een dier voeg ik een `Date.now()` functie toe die bijhoudt wanneer de gebruiker heeft gekeken naar het dier, daarna telt de server af en als de tijd op nul staat, dan wordt deze automatisch verwijderd.
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/25c77366-f646-458b-b9bc-163a1fb4c64a width= 490 height = auto/>
+</p>
+
 
 #### Favorites
 Naast het feit dat mensen terug kunnen kijken naar hun recente dieren willen wij ze ook de optie geven om dieren op te slaan als hun favorieten. Zo kunnen mensen makkelijk en snel de dieren vergelijken waar zij aan denken om te adopteren. Om een dier op te slaan klikken ze op het knopje met een hartje, zodra ze die knop inklikken word het dier opgeslagen via een `./post` in `MongoDB` onder hun `userID`. Deze favorieten worden daarna laten zien op de `account pagina onder Favorites`.
 
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/470b3397-f23c-4c4d-8a80-5e6c39e92369 width= 490 height = auto/>
+</p>
+
 #### Post a pet
 Één van de belangrijkste functies van onze websites is dat jij jouw dieren ook kan uploaden naar de website. Op de account pagina hebben wij een section aangemaakt waar jij jouw dier kan uploaden met alle specifieke informatie die je op de website kan gebruiken. De informatie wordt doormiddel van een `.post(post-a-pet)` geupload naar `MongoDB` in de `customPets` collection. Deze custom pets werken precies hetzelfde als de pets uit de API, met dezelfde informatie en `ID tag`. Omdat zij dezelfde informatie delen als de API dieren, kunnen ze dus ook worden laten zien op de detail pagina.
 
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/b3f30bea-6588-4d51-ba5e-7b09a152bb07 width= 490 height = auto/>
+</p>
+
 Naast het feit dat jij deze dieren kan uploaden, kan jij ze ook zien in de MyInfo section onder de MyPets header op de account pagina. Hier zie jij al jouw dieren in een kort maar krachtig overzicht.
+
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/f6b764f4-51b8-4a10-8cdd-a837c6219b6b width= 490 height = auto/>
+</p>
 
 ## Feedback
 
