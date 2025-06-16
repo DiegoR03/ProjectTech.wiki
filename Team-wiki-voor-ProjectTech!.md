@@ -12,8 +12,23 @@
 * Anna Tolhuis - Frontend en Backend Developer 
 * Xavannah Baars - Frontend Developer 
 
+## 1.3 Coding Standards
+* Camel Case
+* Engels
+* Single quote
+* Punt komma's gebruiken
+* Comments toevoegen
+* boolean gebruik werkwoord (voorbeeld = isEating)
+* function gebruik ook werkwoord (voorbeeld = loadHome)
+* Gitflow, geef duidelijke updates wat je pushed
+* Standaard samantisch HTML/CSS
+* File names, wees consistent en gebruik underscores, root namen van kleuren
+
+## 1.4 Figma Link
+https://www.figma.com/design/jmdUsETSxNEe4IkVXrW1Cl/ProjectTech---Team2?node-id=0-1&t=I3cECRXZtMKmqXXe-1
+
 # 2. Concept
-## 2.1 Must and extra
+## 2.1 Musts
 ### Must
 * Environment
 * Age
@@ -25,8 +40,6 @@
 
 ### Extra
 * Status
-
-
 
 ## 2.2 Job stories:
 **Ocean**
@@ -49,26 +62,10 @@ When I come across a pet that interests me, I want to view photos, videos, and a
 - Saving pets 
 When I’m looking for a pet but not ready to commit yet, I want to save pets to a “Favorites” list, so I can find them easily and compare them later.
 
-
 ## 2.3 Het idee 
 Ons project is een interactieve pet-matching website waarop gebruikers huisdieren kunnen vinden of aanbieden op basis van persoonlijke voorkeuren. Door middel van een matching-algoritme worden gebruikers gekoppeld aan geschikte huisdieren, gebaseerd op factoren zoals levensstijl, leeftijd, gezinssituatie, enz. Dit maakt het adoptieproces persoonlijker, efficiënter en gebruiksvriendelijker dan traditionele adoptiesites. Het platform gaat verder dan alleen matching. Gebruikers kunnen ook met elkaar in contact komen om ervaringen te delen of vragen te stellen over het dier.
 
-## Coding Standards
-* Camel Case
-* Engels
-* Single quote
-* Punt komma's gebruiken
-* Comments toevoegen
-* boolean gebruik werkwoord (voorbeeld = isEating)
-* function gebruik ook werkwoord (voorbeeld = loadHome)
-* Gitflow, geef duidelijke updates wat je pushed
-* Standaard samantisch HTML/CSS
-* File names, wees consistent en gebruik underscores, root namen van kleuren
-
-## Figma Link
-https://www.figma.com/design/jmdUsETSxNEe4IkVXrW1Cl/ProjectTech---Team2?node-id=0-1&t=I3cECRXZtMKmqXXe-1
-
-## Layout/ navigation for the site 
+## 2.4 Layout/ navigation for the site 
 * Homepage
 * Browse 
 * Detail
@@ -78,6 +75,69 @@ https://www.figma.com/design/jmdUsETSxNEe4IkVXrW1Cl/ProjectTech---Team2?node-id=
 * Register account
 * Pet search profile 
 * Forgot password 
+
+# 3. Functionaliteiten
+
+## 3.1 Registreren
+De gebruiker moet een account kunnen aanmaken. Via MongoDB moeten wij dit account omzzetten in informatie zodat de gebruiker deze altijd kan gebruiken om opnieuw in te loggen
+**Benodigdheden:**
+
+* Username aanmaken
+* E-mail invullen
+* Wachtwoord aanmaken
+* Wachtwoord herhalen
+* Al een account? Log in
+Het moet een simpele pagina zijn met niet veel verschillende elementen zodat gebruikers meteen weten wat ze hier kunnen doen en hoeveel ze moeten doen om een account aan te maken. 
+
+## 3.2 Inloggen
+De gebruiker moet kunnen inloggen op hun gemaakte account. Via MongoDB kunnen wij informatie door de gebruiker aan laten maken en in de vorm van een account omzetten zodat zij kunnen inloggen.
+**Benodigdheden:**
+
+* Username/E-mail invullen
+* Wachtwoord invullen
+* Nog geen account? Registreer nu
+* Wachtwoord vergeten?
+
+Het moet een simpele pagina zijn met niet veel verschillende elementen zodat gebruikers meteen weten dat ze hier moeten inloggen.
+
+## 3.3 Zoekprofiel
+
+Naast het creëren van een normale gebruikers profiel, kun je tijdens het zoeken voor een dier ook een Zoekprofiel maken. Hier kun je aangeven welk dier je wilt zonder dat je je hele eigen account moet aanpassen op jouw keuzes. Dit account kun je maken op de zoekpagina. Dus je hebt straks een Gebruikersprofiel EN een Zoekprofiel
+Filteren (+ wis filters)
+
+Tijdens het zoeken van dieren moeten mensen kunnen filteren, zodat hun resultaten meer zijn gebaseerd op wat ze nodig hebben/willen. Mensen willen vaak specifieke dieren in specifieke omstandigheden, dus willen we mensen de optie geven om meerdere keuzes te maken.
+
+## 3.4 Filter keuzes
+
+* Soort dier
+* Leeftijd
+* Activiteit (Hoe druk een dier is)
+* Afstand
+* Naam (Optioneel)
+* Afkomst (Gezin of Asiel)
+
+## 3.5 Zoeken
+
+Gebruikers moeten bepaalde dieren of zelfs personen opzoeken, zodat ze specifieke zoekresultaten kunnen krijgen in plaats van een uitgebreid resultaat. Dit geeft de gebruikers een betere ervaring en zorgt voor meer orde op de website zelf.
+
+## 3.6 Zoek resultaten
+
+* Dieren
+* Accounts
+* Locatie
+
+## 3.7 Connecten
+
+Om het contact simpeler te houden tussen de gebruiker en verkopen, kun je connecten met een verkoper. Zo houd je gemakkelijk contact en hoef je niet steeds opnieuw te zoeken naar het account/dier.
+
+## 3.8 Favorieten
+
+Tijdens het zoeken zullen gebruikers ongetwijfeld meerdere dieren vinden die ze leuk genoeg vinden om te adopteren, dus we willen de gebruikers 'Favorieten' laten kiezen. Elk dier dat zij als favoriet kiezen wordt in een lijst geplaatst zodat ze deze later kunnen terugkijken en vergelijken.
+
+## 3.9 Kan worden gebruikt zonder account, maar moet inloggen voor liken en contact
+
+De gebruikers hebben niet altijd zin om een heel account aan te maken, terwijl ze maar even rond willen kijken naar dieren of zelfs alleen één dier willen bekijken. Dus wij willen de gebruikers de mogelijkheid geven om de website te gebruiken, maar zonder in te loggen. Het verschil is dat je dan minimum functies krijgt en geen contact op kan nemen met de verkoper van het dier. Zo heb je minder kans op oplichters en houden we alles netjes en duidelijk voor de verkopers.
+
 
 
 
