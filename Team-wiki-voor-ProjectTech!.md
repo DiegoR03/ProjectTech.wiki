@@ -141,6 +141,82 @@ Tijdens het zoeken zullen gebruikers ongetwijfeld meerdere dieren vinden die ze 
 
 De gebruikers hebben niet altijd zin om een heel account aan te maken, terwijl ze maar even rond willen kijken naar dieren of zelfs alleen één dier willen bekijken. Dus wij willen de gebruikers de mogelijkheid geven om de website te gebruiken, maar zonder in te loggen. Het verschil is dat je dan minimum functies krijgt en geen contact op kan nemen met de verkoper van het dier. Zo heb je minder kans op oplichters en houden we alles netjes en duidelijk voor de verkopers.
 
+# 4. Technische Analyse
+
+**Doel**
+Een website waarop gebruikers dieren kunnen zoeken die passen bij hun voorkeuren. De data komt uit een zelfgebouwde backend of een externe API. Gebruikers kunnen filteren op o.a. soort, leeftijd, karakter en locatie.
+
+---
+
+## 4.1 API-koppeling – Opties
+
+### Optie A: Zelf backend bouwen
+- Gebruik **Node.js** met **Express.js**.
+- Zet een database op met **MongoDB** 
+
+
+### Optie B: Externe dieren-API integreren
+- Gebruik een bestaande API, zoals:
+  - [Petfinder API](https://www.petfinder.com/developers/)
+  - [RescueGroups API](https://userguide.rescuegroups.org/)
+- Zet een backend-proxy op voor extra filtering en controle.
+- Eventueel opslaan in eigen database voor caching of uitbreidingen.
+
+### Optie C: Mock-data gebruiken
+- Genereer statische JSON met [Mockaroo](https://mockaroo.com/) of handmatig.
+- Handig voor prototyping of als geen API beschikbaar is.
+- Combineer eventueel met frontend filtering.
+
+---
+
+## 4.2 Filterfunctionaliteit – Opties
+
+### Optie A: Backend filtering 
+- Ontvang filters als query parameters in de backend.
+
+
+### Optie B: Frontend filtering
+- Haal alle dieren op via één request: `GET /dieren`.
+- Voer filtering uit met JavaScript of React (`.filter()` functie).
+
+Nadelen:
+
+Alle data moet eerst geladen worden.
+Minder schaalbaar bij grote datasets.
+
+Voordelen:
+
+Snelle implementatie.
+Geen backend-logica nodig.
+
+## 4.3 Matchlogica – Opties
+
+Het doel van matchlogica is om dieren te rangschikken of selecteren op basis van hoe goed ze aansluiten bij de voorkeuren van de gebruiker.
+
+---
+
+### Optie A: Scoring-systeem 
+
+- Elk dier krijgt een score gebaseerd op hoeveel kenmerken overeenkomen met de voorkeuren van de gebruiker.
+- Resultaten worden gesorteerd van hoogste naar laagste score.
+- Hiermee kun je ook suggesties tonen als er geen perfecte match is.
+
+
+### Optie B: Hard filters (exacte match)
+
+- Alleen dieren tonen die exact voldoen aan alle ingestelde voorkeuren van de gebruiker.
+- Simpel te implementeren, maar minder flexibel.
+- Kans op geen resultaten als gebruikers te specifieke voorkeuren instellen.
+- Geschikt voor situaties waar alleen een perfecte match relevant is.
+
+| Kenmerk                | Scoring-systeem | Hard filters |
+|------------------------|------------------|--------------|
+| Implementatie          | Gemiddeld        | Eenvoudig    |
+| Flexibiliteit          | Hoog             | Laag         |
+| Aanbevelingen mogelijk| Ja               | Nee          |
+| Gebruikerservaring     | Flexibel | Strikt       |
+
+
 
 
 
