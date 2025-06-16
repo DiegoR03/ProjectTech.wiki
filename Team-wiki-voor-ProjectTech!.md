@@ -144,6 +144,7 @@ De gebruikers hebben niet altijd zin om een heel account aan te maken, terwijl z
 # 4. Technische Analyse
 
 **Doel**
+
 Een website waarop gebruikers dieren kunnen zoeken die passen bij hun voorkeuren. De data komt uit een zelfgebouwde backend of een externe API. Gebruikers kunnen filteren op o.a. soort, leeftijd, karakter en locatie.
 
 ---
