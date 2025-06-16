@@ -13,7 +13,7 @@
 * Xavannah Baars - Frontend Developer 
 
 # 2. Concept
-## 2.1 Het concept 
+## 2.1 Must and extra
 ### Must
 * Environment
 * Age
@@ -27,9 +27,8 @@
 * Status
 
 
-## Technische analyse:
 
-## Job stories:
+## 2.2 Job stories:
 
 - Choosing the right pet for you
  
@@ -43,6 +42,9 @@ When I come across a pet that interests me, I want to view photos, videos, and a
 
 When I’m looking for a pet but not ready to commit yet, I want to save pets to a “Favorites” list, so I can find them easily and compare them later.
 
+
+## 2.3 Het idee 
+Ons project is een interactieve pet-matching website waarop gebruikers huisdieren kunnen vinden of aanbieden op basis van persoonlijke voorkeuren. Door middel van een matching-algoritme worden gebruikers gekoppeld aan geschikte huisdieren, gebaseerd op factoren zoals levensstijl, leeftijd, gezinssituatie, enz. Dit maakt het adoptieproces persoonlijker, efficiënter en gebruiksvriendelijker dan traditionele adoptiesites. Het platform gaat verder dan alleen matching. Gebruikers kunnen ook met elkaar in contact komen om ervaringen te delen of vragen te stellen over het dier.
 
 ## Coding Standards
 * Camel Case
