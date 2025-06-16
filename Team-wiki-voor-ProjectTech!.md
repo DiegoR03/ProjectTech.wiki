@@ -80,6 +80,7 @@ Ons project is een interactieve pet-matching website waarop gebruikers huisdiere
 
 ## 3.1 Registreren
 De gebruiker moet een account kunnen aanmaken. Via MongoDB moeten wij dit account omzzetten in informatie zodat de gebruiker deze altijd kan gebruiken om opnieuw in te loggen
+
 **Benodigdheden:**
 
 * Username aanmaken
@@ -91,6 +92,7 @@ Het moet een simpele pagina zijn met niet veel verschillende elementen zodat geb
 
 ## 3.2 Inloggen
 De gebruiker moet kunnen inloggen op hun gemaakte account. Via MongoDB kunnen wij informatie door de gebruiker aan laten maken en in de vorm van een account omzetten zodat zij kunnen inloggen.
+
 **Benodigdheden:**
 
 * Username/E-mail invullen
