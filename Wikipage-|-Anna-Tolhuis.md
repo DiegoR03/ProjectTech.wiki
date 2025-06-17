@@ -82,3 +82,15 @@ Onze tweede feedback was dat het zoek profiel onderdeel gebruikers vriendelijker
 ## Nieuwe technieken die ik heb geleerd
 ### Short cuts
 Ik heb een verschillend aantal short cuts geleerd door het kijken van tutorials gericht op waar ik mee bezig was. Dit vind ik persoonlijk erg handig want dit scheelt veel schrijf werk. bijvoorbeeld li*4 maakt 4 list items voor je in 1x. ul.list maakt een ul met als class list. Dit wist ik niet tot ik me dus wat meer er in ben gaan verdiepen.
+
+### Grid tamplate areas
+Inplaats van columns en rows met nummers aangeven in de css per onderdeel in de section aangeven. Dit scheelt herhaling en extra code schrijven. Zo heb ik voor mijn detail pagina `section {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1.5fr;
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    "slider text traits"
+    "slider text traits";
+}` Slider voor de foto slider, text voor de omschrijving van het dier met de naam ect, traits voor de onderdelen met informatie over of het dier gevaccineerd is of niet bijvoorbeeld. `.slider {
+  grid-area: slider;
+}` Door dit dan vervolgens zo in mijn code te zetten scheelt mij dit herhalen en extra code schrijven, daarnaast scheelt het mij ook verwarring met nummers.
