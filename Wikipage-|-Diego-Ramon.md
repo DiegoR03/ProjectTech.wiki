@@ -69,6 +69,74 @@ Wanneer ik nog een huisdier wil adopteren, wil ik in de app een functie zodat ik
   <img src=https://github.com/user-attachments/assets/069333c1-4d6f-4d9b-8a0b-14ecd2092fa6 width = 200 height = auto/>
 </p>
 
+## Gedaan
+### Account
+Login (Get info van MongoDB)
+Registreer (InsertOne naar MongoDB)
+Password change (UpdateOne naar MongoDB)
+CSS voor alle drie
+
+### Account pagina
+MyInfo
+- Edit profile (Image[border-radius: 50%], Name, Story)
+- My Pets
+Recently Viewed
+- Max 5
+- Zelfde stijl als browse.ejs
+Favorites
+- Zelfde stijl als browse.ejs
+Post a Pet
+- Meerdere foto's toevoegen
+- Naam geven
+- General Info (Breed, Type, Size, Gender, Age, Castrated, Coat, Has Shots)
+- Living Situation (Good with: Children, Dogs, Cats. Is Alone Often)
+- Pet Personality (Is Active, Housetrained, Comfortable with Strangers, Playful, Paired with Another Pet)
+- Description 
+
+Search Profiles
+- Show created profiles from FindMyMatch()
+- Load Search
+- Delete Search
+
+Menu Button CSS (Bij 900px breedte veranders de nav in een hamburger menu)
+
+### Header
+Buttons
+- Home
+- Browse
+Dropdowns
+- Notifications
+- Account 
+- Log out
+Profile Image
+- Laat de profiel foto zien van de huidige gebruiker
+
+Menu Button
+- Buttons goed alignen (Display flex)
+
+### Notifications
+* Stuur notificatie naar eigenaar van dier als iemand hun dier opslaat
+* Eigenaar kan gebruiker toestemming geven tot profiel
+* Andere persoon krijgt een nieuwe notificatie binnen met toegang
+
+### Likes
+* Mensen kunnen dieren liken en in hun favorieten opslaan op de account>favorites
+* Mensen kunnen terug kijken, de detail pagina bezoeken en zelfs de favorite verwijderen
+
+### Pull Requests
+* Veel geholpen met pull requests
+* Code gefixed waar veel errors in zaten
+* Merge errors gefixed en verbeterd
+
+### Achtergrond
+* De achtergrond art gemaakt
+* Nightmode achtergrond gemaakt
+* Phone achtergrond gemaakt
+
+### Code
+* Eind code gemerged
+* Minify
+
 ## Prototype ontwikkeling
 ### Login/Register Page
 De eerste pagina die ik ging uitwerken was de Login pagina. Hier kunnen gebruikers inloggen met hun email-adres en hun eigen gekozen wachtwoord. Zoals hierboven te zien is ben ik begonnen met het uitwerken van wireframes (Zie de wireframes van eerder op deze pagina) voor deze pagina. Daarna ben ik begonnen met het uitwerken van de eerste EJS code waar een ‘POST’ form in zit verwerkt. Deze form checkt of de informatie die is ingevoerd overeenkomt met de data van de bestaande gebruiker; daarna wordt de gebruiker ingelogd.
