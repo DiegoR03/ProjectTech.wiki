@@ -285,3 +285,112 @@ We hebben gekozen voor het font Montserrat. De uitstraling van dit font is duide
 
 ### Vormen & stijl
 Voor ons concept wouden we graag een gebruiksvriendelijke website maken die wel aansluit op de doelgroep. De ronde vormen voor een zachtere uitstraling. Daarnaast is de layout simpel en strak om de dieren naar voren te laten komen. We maken gebruik maken van icons en dierlijke elementen om wat aantrekkelijker te maken voor de gebruiker. Daarnaast houden we rekening met een simpel en strak vlakken bij product cards en images om maar met een border radius zodat de harde hoeken eraf zijn. Hierdoor sluit het aan op onze volwassene doelgroep maar wordt de website niet te strak.
+
+////// voorbeelden plaatsen ////////
+
+# 4. Prototypen
+## 4.1 Prototypeontwikkeling
+
+We zijn begonnen met een lijst maken van alle paginas die er ontworpen moesten worden. 
+
+* Homepage
+* Browse (Filters)
+* Detail
+* Accouunt (Huisdieren aanbieden, Husdieren settings, Profiel wijzigen)
+* Favorites (Favoriete dieren laten zien)
+* Login
+* Register account
+* Pet search profile
+* Forgot password
+
+
+## 4.2 Documentatie per pagina 
+### Homepage
+
+### Browse 
+
+### Detail
+Voor deze pagina waren dingen, zoals **Visuele hyrarchie**, **structuur** en **toegankelijkheid** erg belangrijk. Het moet goed leesbaar en door te scannen zijn voor een gebruiker. Hiervoor hebben we een duidelijke structuur neergezet waarin:
+* Filter labels duidelijk terug komen op de pagina.
+* Meerder foto's in een slider weergegeven worden (Op meerdere manieren toegankelijk).
+* Omschrijving van het dier duidelijk weergegeven.
+* Extra informatie wordt onder de omschrijving weergegeven.
+* Like functie die de pagina niet laat herladen en duidelijk aangeeft als het dier is geliked. 
+
+### Account 
+
+### Search profile 
+
+### Login
+
+
+# 5. Evalueren
+## 5.1 Productfeedback
+
+### Feedbacksessie 1 – Visuele consistentie en leesbaarheid
+**De feedback:**
+We kregen als feedback dat ons kleurgebruik te druk en soms slecht leesbaar was. Dit leidde tot verwarring en verminderde toegankelijkheid.
+
+**De aanpak na de feedback:**
+Nieuw kleurenpalet gekozen met donkere basiskleuren en één accentkleur, waardoor elementen beter zichtbaar zijn.
+We hebben consistente elementen zoals de header en buttons op alle pagina’s gelijk getrokken in stijl en positie. Dit verhoogt de herkenbaarheid en zorgt voor een rustigere, overzichtelijke interface.
+
+### Feedbacksessie 2 – Prioriteiten stellen
+**De feedback:**
+In de tweede sessie werd benadrukt dat we ons beter moesten focussen op de belangrijkste onderdelen van het product vóórdat we extra functionaliteiten gingen toevoegen.
+
+**De aanpak na de feedback:**
+We zijn onderling gaan plannen en afstemmen wie wat doet, en hebben we minder belangrijke uitbreidingen tijdelijk geparkeerd.
+Deze keuze zorgde voor meer overzicht, betere taakverdeling en een stabielere basisfunctionaliteit.
+
+### Feedbacksessie 3 – Gebruiksvriendelijkheid van account- en zoekpagina
+**De feedback:**
+In een klassikale feedbackronde kregen we te horen dat de buttons op de accountpagina te onopvallend waren, wat de navigatie lastig maakte.
+Ook kregen we feedback op het zoekprofiel, dat te lang en onoverzichtelijk was.
+
+**De aanpak na de feedback:**
+We hebben dit meteen opgelost door de styling van buttons aan te passen, zodat ze visueel beter opvallen en gebruikers sneller begrijpen waar ze op moeten klikken.
+Het zoekprofiel en aantal vragen is teruggebracht naar 10 vragen. Dit maakt het invullen intuïtiever en verhoogt de gebruikerstevredenheid.
+
+### Feedbacksessie 4 – Toegankelijkheid
+**De feedback:**
+In de vierder sessie werd er naar de detailpagina gericht naar een toegankelijk design met namen op de foto slider.  
+
+**De aanpak na de feedback:**
+Een optie toegevoed om door de slider heen te scrollen met een muis of trackpad.
+Een optie toegevoegd om met de arrowkeys < > naar rechts en links te gaan door de slider heen.
+
+# 6. Vakkundig ontwerpen
+## 6.1 Standaarden
+
+### Coding Standards
+Voordat wij begonnen met het coderen, hebben wij als team een paar coding standards gezet zodat later in het project elkaars code makkelijk konden begrijpen, en zodat er minder verwarring zou ontstaan. Het volgende lijstje is wat wij hebben afgesproken:
+* Camel Case
+* Engels
+* Single quote
+* Punt komma's gebruiken
+* Comments toevoegen
+* boolean gebruik werkwoord (voorbeeld = isEating)
+* function gebruik ook werkwoord (voorbeeld = loadHome)
+* Gitflow, geef duidelijke updates wat je pushed
+* Standaard samantisch HTML/CSS
+* File names, wees consistent en gebruik underscores, root namen van kleuren
+
+### Performance
+CSS code is minified met npm cssnano. Dit scheelt witregels.
+Foto's zijn altijd onder de 500kb, dit zorgt ervoor dat de website snel blijft en niet lang laadt.
+Mappen zijn structureler met een betere indeling, ik heb overbodige mappen samen gevoegd (js and scripts)
+
+### Clarity and Simplicity
+We hebben tijdens het ontwerpen van onze website rekening gehouden met het makkelijk begrijpbaar maken van bepaalde acties die uitgevoerd kunnen worden. Door duidelijke knoppen toe te voegen en een simpele lay-out willen we het gebruikers zo makkelijk mogelijk maken om een dier te adopteren. 
+
+We hebben door verschillende manieren rekening gehouden met simplicity. We hebben bijvoorbeeld op de browse pagina huisdieren staan met daarbij alleen de belangrijkste informatie over het huisdier. Alle overige informatie die handig is om te weten als je een huisdier adopteert staat op de detailpagina van het huisdier. 
+
+### Visuele Hiërarchie en Consistentie
+Tijdens het ontwerpen heb ik rekening gehouden met de visuele hiërarchie en consistentie van het ontwerp. De belangrijke informatie krijgt een groter en vetgedrukt lettertype. Elementen die belangrijk zijn krijgen een opvallende kleur om aandacht te trekken. Door steeds terug kerende elementen te gebruiken en dezelfde stijl aan te houden creëer je consistentie. Hierdoor heb je weet de gebruiker wat hij kan verwachten en heb je merkidentiteit. 
+
+### Accessibility
+We hebben de kleuren getest op de WCAG-contrastnormen zodat ze niet alleen goed leesbaar zijn maar ook toegankelijk. Het contrast zorgt ervoor dat je een grote doelgroep van mensen met minder goed visueel contrast ook de interface zonder moeite kunnen begrijpen. 
+
+### Feedback and Responsiveness
+We hebben op de website verschillende manieren van feedback verwerkt om de gebruikers in de goede richting te sturen en te helpen met problemen oplossen. Hieronder staan twee voorbeelden van feedback die we hebben toegepast op onze website. 
