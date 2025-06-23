@@ -240,9 +240,7 @@ Tijdens het zoeken zullen gebruikers ongetwijfeld meerdere dieren vinden die ze 
 
 De gebruikers hebben niet altijd zin om een heel account aan te maken, terwijl ze maar even rond willen kijken naar dieren of zelfs alleen één dier willen bekijken. Dus wij willen de gebruikers de mogelijkheid geven om de website te gebruiken, maar zonder in te loggen. Het verschil is dat je dan minimum functies krijgt en geen contact op kan nemen met de verkoper van het dier. Zo heb je minder kans op oplichters en houden we alles netjes en duidelijk voor de verkopers.
 
-## 3.2 Visueel communiceren
-
-## 3.3 Stijlgids
+## 3.2 Stijlgids
 Tijdens het proces van ons concept visueel tot leven brengen zijn we lang bezig geweest met het vinden van onze eigen stijl en merk identiteit.
 
 ### Naam en merkidentiteit
