@@ -1,7 +1,5 @@
 # Anna Tolhuis haar werk map
 
-Hierin komen alle onderdelen van mijn ontwerp keuzes, proces en leermomenten, om mijn groei tijdens dit vak te documenteren.
-
 ## Brainstorm
 Matching site voor bakken:
 Op deze site kunnen mensen recepten delen voor al hun zelfgemaakte sweat treats. Op hun voorkeuren kunnen de mensen aan elkaar gekoppeld worden en zo ook tips en tricks delen.
@@ -67,6 +65,23 @@ Voor de basis heb ik eerst zelf een paar verzonnen dieren neer gezet om te kijke
 ### Met de API
 Omdat het in de favoriete pagina komt is het meer dan alleen de API waar het aan vast moet komen te zitten het moet ook linken aan de gebruiker en zijn gekozen favoriete. Met een beetje hulp van ChatGPT begreep ik hoe ik dit kon doen en dat er 2 manieren voor waren. De beste manier voor ons was de wat uitgebreidere manier, omdat dit dan niet in conflict komt met de andere functies die gebruik maken van de API.
 
+## Like function
+### De basics
+Op onze website maken we veel gebruik van een like functie. Hier heb ik doormiddel van CSS en JS een animatie aan toegevoegd. De animatie werkt doormiddel van 1 afbeelding met 28 delen waar doormiddel met CSS er door heen gescrold wordt. In de JavaScript heb ik er voor gezorgd dat doormiddel van een click hij actief gaat werken. Dit moet uiteraard ook worden gelinkt aan het toevoegen van de favoriete pagina. Om dit te laten werken heb ik een Try catch functie toegevoegd in mijn JS.
+
+### Zonder herladen
+De website herlade daarentegen nog wel de pagina en hield het hartje niet roze. Dus ook deze functie hebben we toegevoegd doormiddel van `heartIcon.addEventListener('click', async e => {
+    e.preventDefault();` aan de JS toe te voegen. Maar om alles te laten werken moest er in de server ook deze regel worden toegevoegd `            // ✅ Fetch favorite pet IDs
+            const favoritePetIds = userId ? await getFavoritesForUser(userId) : [];
+    
+            res.render('detail', { pet, favoritePetIds }); // ✅ Pass them to EJS
+        } catch (err) {
+            console.error("Error in /detail route:", err);
+            res.status(500).send('Error fetching pet details.');
+        }`
+### Waar liep ik tegen aan
+Dit werkte half en wilde niet werken op de browse pagina en andere pagina's dus heb ik dit uiteindelijk ook doorgegeven aan mijn team genoten die hebben het opgepakt en hebben het ook op de andere pagina's werkende gemaakt.
+
 ## feedback
 ### feedback sessie 1
 hou je ontwerp consistent en zorg dat kleuren goed zichtbaar zijn pas dit zo nodig aan.
@@ -78,19 +93,3 @@ Zorg dat jullie weten wat belangrijk is en doe dit eerst voor jullie allemaal ex
 Ons eerste feedback was dat onze buttons op de account pagina niet duidelijk naar voren kwamen dit maakte de gebruikers ervaring minder prettig.
 
 Onze tweede feedback was dat het zoek profiel onderdeel gebruikers vriendelijker moest, omdat deze op het moment gewoon te lang is en er geen bevestiging button aanwezig was. Als tip kregen wij hier voor om het te houden bij ongeveer 5 vragen en het toevoegen van een bevestig mijn keuze bij elke vraag. Zo is ook de pagina waar je al je keuzes kan aanpassen overbodig en levert het een prettigere ervaring.
-
-## Nieuwe technieken die ik heb geleerd
-### Short cuts
-Ik heb een verschillend aantal short cuts geleerd door het kijken van tutorials gericht op waar ik mee bezig was. Dit vind ik persoonlijk erg handig want dit scheelt veel schrijf werk. bijvoorbeeld li*4 maakt 4 list items voor je in 1x. ul.list maakt een ul met als class list. Dit wist ik niet tot ik me dus wat meer er in ben gaan verdiepen.
-
-### Grid tamplate areas
-Inplaats van columns en rows met nummers aangeven in de css per onderdeel in de section aangeven. Dit scheelt herhaling en extra code schrijven. Zo heb ik voor mijn detail pagina `section {
-  display: grid;
-  grid-template-columns: 2fr 2fr 1.5fr;
-  grid-template-rows: auto auto;
-  grid-template-areas:
-    "slider text traits"
-    "slider text traits";
-}` Slider voor de foto slider, text voor de omschrijving van het dier met de naam ect, traits voor de onderdelen met informatie over of het dier gevaccineerd is of niet bijvoorbeeld. `.slider {
-  grid-area: slider;
-}` Door dit dan vervolgens zo in mijn code te zetten scheelt mij dit herhalen en extra code schrijven, daarnaast scheelt het mij ook verwarring met nummers.
