@@ -1,7 +1,7 @@
 # 1. Oriënteren en conceptualiseren
 
 ## Ideeën
-* Blog waar je originele activiteiten op plaatst
+**Blog waar je originele activiteiten op plaatst**
 
 **Reis matchmaker**
 * Voor als je al op reis bent 
@@ -13,7 +13,7 @@
 * Rondreizen ?? 
 * Rustig of intensief?? Activiteiten inplannen
 
-**Hoe kies ik mijn vakantie land?? **
+**Hoe kies ik mijn vakantie land??**
 * Activiteiten 
 * Ver of dichtbij??
 * Lang of kort??
