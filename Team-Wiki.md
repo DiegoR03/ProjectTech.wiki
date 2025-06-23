@@ -235,7 +235,9 @@ Tijdens het zoeken zullen gebruikers ongetwijfeld meerdere dieren vinden die ze 
 De gebruikers hebben niet altijd zin om een heel account aan te maken, terwijl ze maar even rond willen kijken naar dieren of zelfs alleen één dier willen bekijken. Dus wij willen de gebruikers de mogelijkheid geven om de website te gebruiken, maar zonder in te loggen. Het verschil is dat je dan minimum functies krijgt en geen contact op kan nemen met de verkoper van het dier. Zo heb je minder kans op oplichters en houden we alles netjes en duidelijk voor de verkopers.
 
 ## 3.2 Visueel communiceren
+
 ## 3.3 Stijlgids
+Tijdens het proces van ons concept visueel tot leven brengen zijn we lang bezig geweest met het vinden van onze eigen stijl en merk identiteit.
 
 ### Naam en merkidentiteit
 Naam: PetMatch
@@ -246,14 +248,39 @@ Visie: “Discover your ideal pet companion through our tailored matching algori
 
 Misie: “At PetMatch, we simplify pet adoption by connecting you with your ideal furry friend through a smart, personalized platform. Together, we create joyful, lasting relationships while giving shelter animals the loving homes they deserve.”
 
+### Logo
+
+We hebben het logo ontworpen als strak en duidelijk merk imago. Het oranje poot afdrukje zorgt voor een beeldmerk en de PetMatch in de zelfde kleur blauw als we op de website gebruiken voor een strakke en professionele uitstraling.
+
+<img width="464" alt="Screenshot 2025-06-23 at 18 11 14" src="https://github.com/user-attachments/assets/0da2e0c8-4d20-4f5d-a602-d688df2e6f9a" />
+
 ### Kleuren en vormgeving
 **Kleuren:**
 * Primaire kleur: Blauw - #4177BE
 * Accent kleur: Oranje - #F47429
 * Font kleur: Donkerblauw - #0D3149
-* Achtergrond kleur: #FFFFFF
+* Achtergrond kleur: Wit - #FFFFFF
 
-Vormgeving: Ronde vormen voor een zachtere uitstraling. Simpel en strak om de dieren nar voren te laten komen en gebruik maken van dierlijke elementen. Ook simpel en strak om bij onze volwassene doelgroep aan te sluiten.
+<img width="884" alt="Screenshot 2025-06-23 at 17 51 19" src="https://github.com/user-attachments/assets/c95a2b0b-f384-4bb0-b266-ac57db29a1e2" />
+
+Omdat we onze website zo toegankelijk mogelijk willen maken hebben we er voor gekozen om hem ook voor darkmode te ontwerpen. We hebben kleuren gekozen die passen bij ons concept maar toch wel leesbaar toegankelijk zijn voor de gebruiker. 
+
+**Kleuren darkmode:**
+* Primaire kleur: Blauw - #033B85
+* Accent kleur: Oranje - #E7621AE7621A
+* Font kleur: Wit - #FFFFFF
+* Achtergrond kleur: #000000
+<img width="633" alt="Screenshot 2025-06-23 at 18 05 14" src="https://github.com/user-attachments/assets/f00c22e5-4e72-47d3-a554-b6255bced721" />
+
+### Typografie 
+We hebben gekozen voor het font Montserrat. De uitstraling van dit font is duidelijk en strak waardoor het aansluit op onze uitstraling. Het is een font leesbaar is op zowel desktop als mobiel en is compatibel met de meeste platforms en browsers. 
+
+<img width="448" alt="Screenshot 2025-06-23 at 17 53 43" src="https://github.com/user-attachments/assets/5f24ebaa-cb74-4245-87bf-1cc1001b472a" />
+
+### Vormen & stijl
+Voor ons concept wouden we graag een gebruiksvriendelijke website maken die wel aansluit op de doelgroep. De ronde vormen voor een zachtere uitstraling. Daarnaast is de layout simpel en strak om de dieren naar voren te laten komen. We maken gebruik maken van icons en dierlijke elementen om wat aantrekkelijker te maken voor de gebruiker. Daarnaast houden we rekening met een simpel en strak vlakken bij product cards en images om maar met een border radius zodat de harde hoeken eraf zijn. Hierdoor sluit het aan op onze volwassene doelgroep maar wordt de website niet te strak.
+
+////// voorbeelden plaatsen ////////
 
 # 4. Prototypen
 ## 4.1 Prototypeontwikkeling
