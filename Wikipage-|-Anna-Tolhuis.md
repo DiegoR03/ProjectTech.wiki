@@ -12,39 +12,27 @@ Op deze site kunnen gebruikers op gebied van kleding stijl hun beste winkel matc
 
 ## Job story's
 
-### De oudere gebruiker
-Deze gebruiker is wat ouder en zoekt een huisdier die niet te druk is en al wat ouder, hij vind het niet erg om wat meer tijd in het huisdier te steken aangezien hij er genoeg tijd voor heeft. Hij wil dit gemakkelijk kunnen uitzoeken, omdat ze technisch niet zo goed zijn. Zodat hij een leuk huisdier kan vinden die goed bij hem past en waarvan hij weet wat het huisdier nodig heeft van hem.
+**De oudere gebruiker**
+Zoekt een rustig, ouder huisdier en wil dit eenvoudig kunnen vinden via duidelijke filters en een overzichtelijke, eenvoudige interface. Belangerijk is dat de gebruiker dit makkelijk kan vinden en het ook goed en duidelijk leesbaar is.
 
-### De liefhebbende gebruiker
-Deze gebruiker vind veel huisdieren leuk en wilt ze graag op 1 plek terug kunnen vinden. Want op deze manier kan hij snel zijn favoriete huisdieren terug vinden en zien of deze nog beschikbaar zijn voor adoptie.
+**De dierenvriend**
+Wil meerdere favoriete dieren kunnen opslaan en meldingen ontvangen over beschikbaarheid. Zo blijft hij op de hoogte en kan hij snel reageren als er een match vrijkomt.
 
-### De gebruikers met gezinnen
-Deze gebruikers zijn opzoek naar een huisdier dat past bij hun drukke gezin en willen een makkelijke manier om een huisdier te kunnen filteren op gezinsvriendelijkheid, leeftijd (het liefst jong, zodat hij mee kan groeien met de familie) en activiteit. Zo hopen zij de perfecte uitbreiding te vinden voor het gezin.
+**Het gezin**
+Zoekt een gezinsvriendelijk huisdier dat kindvriendelijk, speels maar ook goed te begeleiden is. Filters op energieniveau, leeftijd en gedrag helpen hen de juiste keuze te maken.
 
-### De gebruiker die wat wilt delen
-Deze gebruiker heeft net een nieuw nestje met kittens gekregen, en wilt zorgen dat zij een thuis krijgen door dit op een gemakkelijke manier te kunnen delen met eigenschappen foto's etc. Zo hoopt deze gebruiker dat andere gebruikers deze kittens een veilig huisje kunnen vinden.
+**De fokker of verzorger**
+Wil eenvoudig dieren kunnen aanbieden met foto's en kenmerken via een uploadformulier. Zo kunnen ze snel en overzichtelijk een dier presenteren aan geïnteresseerde gebruikers.
+
 
 ## Wire frames (Detail pagina)
-Op deze pagina kan de bezoeker uiteindelijk meer informatie krijgen over het dier, om zo te kunnen zien of het dier wel echt geschikt is voor hun. Dit is in verschillende stijlen uitgewerkt te zien op de gezamenlijke figma pagina. 
+Als basis voor het goed kunnen structureren van de detail pagina heb ik een wire frame gemaakt. Zo kregen wij als groep een goed idee van wat waar zou kunnen te komen staan en ook elkaar feedback geven op waarom iets goed werkt en waarom niet. Ik heb vooral gelet op of:
+-	De wireframe een duidelijke contentstructuur en gebruikersflow toont.
+-	De wireframe een overzichtelijke plaatsing van elementen: foto’s, eigenschappen en knoppen bevat.
+-	Zorgt de indeling er voor dat gebruikers straks direct begrijpen wat ze zien en hoe ze kunnen handelen. 
 
-## Styling
-We willen een vrolijke en zachte uitstraling gaan geven aan onze matching site, omdat we dit toepasselijk vinden voor het adopteren van huisdieren. 
-
-### Naam en visie
-* Naam: PetMatch of PetLink
-* Slogan: “find your purr-fect match with pet match!”
-* Visie: “Discover your ideal pet companion through our tailored matching algorithm that considers your lifestyle and preferences.”
-* Misie: “At PetMatch, we simplify pet adoption by connecting you with your ideal furry friend through a smart, personalized platform. Together, we create joyful, lasting relationships while giving shelter animals the loving homes they deserve.”
-
-### Kleuren en vormgeving
-Kleuren:
-* Paars/ Blauw: #90A5EC
-* Oranje: #F47429
-* Zwart: #645D5D
-* Wit: #EAEAEA
-
-Vormgeving:
-Ronde vormen voor een zachtere uitstraling. Simpel en strak om de dieren nar voren te laten komen en gebruik maken van dierlijke elementen. Ook simpel en strak om bij onze volwassene doelgroep aan te sluiten.
+## Mi-fi
+Voor de login-, registratie- en homepage heb ik extra aandacht besteed aan visuele consistentie en styling. Denk aan button stijl, invoervelden en visuele hiërarchie. Het doel was om een beter idee te krijgen van hoe we consistentie in de website konden krijgen en hoe we de leegte in de login en registratie pagina konden ver komen.
 
 ## Detail page
 ### De api aanroepen
