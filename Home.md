@@ -151,11 +151,11 @@ We hebben voor een interactieve pet-matching website waarop gebruikers huisdiere
 
 **Xavannah**
 
-* **Choosing the right pet for you** | When I’m unsure which pet is the right match for me, I want to filter available animals by breed, age, and behaviour?, so I can select which animal is suitable for me.
+* **Het juiste huisdier voor jou kiezen** | Als ik niet zeker weet welk huisdier bij me past, wil ik beschikbare dieren filteren op ras, leeftijd en gedrag, zodat ik het geschikte dier kan selecteren.
 
-* **Viewing a pets profile** | When I come across a pet that interests me, I want to view photos, videos, and a profile, so I can understand its behaviour/ rate its appearance before arranging a visit.
+* **Een huisdierenprofiel bekijken** | Als ik een huisdier tegenkom dat me interesseert, wil ik foto's, video's en een profiel bekijken, zodat ik het gedrag en uiterlijk kan begrijpen voordat ik een afspraak maak.
 
-* **Saving pets** | When I’m looking for a pet but not ready to commit yet, I want to save pets to a “Favorites” list, so I can find them easily and compare them later.
+* **Huisdieren opslaan** | Als ik op zoek ben naar een huisdier, maar nog niet klaar ben om me te binden, wil ik huisdieren opslaan in een lijst met favorieten, zodat ik ze later gemakkelijk kan vinden en vergelijken.
 
 **Diego**
 
