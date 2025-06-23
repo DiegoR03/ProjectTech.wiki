@@ -91,12 +91,19 @@ Elk dier heeft een omschrijving maar hier van krijg ik een minimale omschrijving
 Op onze website maken we veel gebruik van een like functie. Hier heb ik doormiddel van CSS en JS een animatie aan toegevoegd. De animatie werkt doormiddel van 1 afbeelding met 28 delen waar doormiddel met CSS er door heen gescrold wordt. In de JavaScript heb ik er voor gezorgd dat doormiddel van een click hij actief gaat werken. Dit moet uiteraard ook worden gelinkt aan het toevoegen van de favoriete pagina. Om dit te laten werken heb ik een Try catch functie toegevoegd in mijn JS.
 
 ## Week 8
-## De detail pagina
-### Foto slider
-Omdat de dieren in de API meerdere foto's hebben wilde we een slider toevoegen aan de pagina. In de eerste instantie heb ik dit gedaan door een slider die 4 foto's genereerde en die in een slider te stoppen. Ik kreeg daarentegen de tip tijdens de feedback om gebruik te maken van het fijt dat de foto's zich in een array bevinden. Met daarnaast de feedback om hem ook meer toegankelijk te maken door een muis scrol optie toe te voegen en een arrow key optie.
+### De detail pagina
+**Foto slider**
+Omdat de dieren in de API meerdere foto's hebben, wilden we een fotogalerij-slider toevoegen aan de detailpagina. In eerste instantie genereerde ik handmatig vier afbeeldingen en plaatste deze in een slider. Tijdens een feedbacksessie kreeg ik echter de tip om gebruik te maken van het feit dat de foto's al als array beschikbaar zijn in de API. Hierdoor kon ik de afbeeldingen dynamisch genereren, wat het proces efficiënter en schaalbaarder maakte.
 
-### Responsive design
-Ook moest het geheel nog komen te werken op mobiel formaat. Normaal gesproken doe je dit aan het begin, maar wij hadden eigenlijk alleen de planning om desktop te doen.
+Daarnaast werd aangeraden om de slider toegankelijker te maken. Op basis van die feedback heb ik functionaliteiten toegevoegd zoals:
+
+* Scrollen door de foto's met een muis of trackpad
+* Navigeren met de pijltoetsen (← →) op het toetsenbord
+
+**Responsive design**
+In het begin hebben we vooral gefocust op de desktopversie van de website, omdat dat het uitgangspunt was in onze planning. Later kregen we er nog een extra week bij, en toen werd het ook de bedoeling dat de site goed werkte op mobiel.
+
+Daarom ben ik aan de slag gegaan met het responsief maken van de detail pagina. Met behulp van media queries, flexbox en grid heb ik ervoor gezorgd dat de layout zich automatisch aanpast aan verschillende schermformaten. Zo ziet de site er nu ook netjes uit en werkt hij goed op telefoons, tablets en desktop.
 
 **Reflectie:** Accessibility verbeteren via input van feedbacksessies maakte de interface direct beter bruikbaar.
 
