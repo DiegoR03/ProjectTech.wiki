@@ -26,12 +26,38 @@ Zoekt een gezinsvriendelijk huisdier dat kindvriendelijk, speels maar ook goed t
 **De fokker of verzorger**
 Wil eenvoudig dieren kunnen aanbieden met foto's en kenmerken via een uploadformulier. Zo kunnen ze snel en overzichtelijk een dier presenteren aan geïnteresseerde gebruikers.
 
-## Week 4 - Wireframes & Mi-Fi
+## Week 4 - Wireframes, Styling & Mi-Fi
 ### Wire frames (Detail pagina)
 Als basis voor het goed kunnen structureren van de detail pagina heb ik een wire frame gemaakt. Zo kregen wij als groep een goed idee van wat waar zou kunnen te komen staan en ook elkaar feedback geven op waarom iets goed werkt en waarom niet. Ik heb vooral gelet op of:
 -	De wireframe een duidelijke contentstructuur en gebruikersflow toont.
 -	De wireframe een overzichtelijke plaatsing van elementen: foto’s, eigenschappen en knoppen bevat.
 -	Zorgt de indeling er voor dat gebruikers straks direct begrijpen wat ze zien en hoe ze kunnen handelen. 
+
+### Styling
+**Inspiratie**
+Voor PetMatch staat een gebruiksvriendelijke, toegankelijke en warme uitstraling centraal. We hebben onderzocht hoe vergelijkbare platforms visuele elementen inzetten, en gekozen voor een stijl die rust, zachtheid en betrouwbaarheid uitstraalt. We willen geen drukke visuals, overmatige kleurwisselingen of speelse typografie, maar juist een rustige strakke uitstraling.
+
+**Kleueren palet**
+Het kleurenpalet is zorgvuldig gekozen met leesbaarheid, toegankelijkheid en focus in gedachten:
+Paars/ Blauw - #90A5EC
+Oranje - #F47429
+Zwart - #645D5D
+Wit - #EAEAEA
+
+**Vorm**
+-	Ronde vormen: zorgen voor een vriendelijke uitstraling
+-	Strakke lay-out: visueel rustig, ondersteunt volwassen en serieuze doelgroep
+-	Dierlijke elementen: subtiele iconen of illustraties (bijv. pootafdruk, oren) voor herkenning zonder kinderlijk over te komen
+
+**Merk identiteit**
+-	Naam: PetMatch
+-	Slogan: “Find your purr-fect match with PetMatch!”
+-	Visie: “Discover your ideal pet companion through our tailored matching algorithm that considers your lifestyle and preferences.”
+-	Missie: “At PetMatch, we simplify pet adoption by connecting you with your ideal furry friend through a smart, personalized platform. Together, we create joyful, lasting relationships while giving shelter animals the loving homes they deserve.”
+
+**Doelgroep**
+Onze primaire doelgroep zijn gebruikers van 25 jaar en ouder.
+Deze keuze is gebaseerd op de veronderstelling dat zij vaker zelfstandig beslissen over huisdieraanschaf én bewust zoeken naar betrouwbare platforms. Het design speelt hierop in met een volwassen, rustgevende stijl.
 
 ### Mi-fi
 Voor de login-, registratie- en homepage heb ik extra aandacht besteed aan visuele consistentie en styling. Denk aan button stijl, invoervelden en visuele hiërarchie. Het doel was om een beter idee te krijgen van hoe we consistentie in de website konden krijgen en hoe we de leegte in de login en registratie pagina konden ver komen.
