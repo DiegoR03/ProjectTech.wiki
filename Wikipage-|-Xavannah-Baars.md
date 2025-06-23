@@ -99,5 +99,3 @@ In de vierder sessie ging het vooral om het ontwerp van de foto slider op de det
 ## Feedback aan elkaar
 We hebben zelf als groepje ook heel veel feedback aan elkaar gevraagd over ontwerpkeuzes en wat we ergens van vonden. We zijn natuurlijk met ze vieren waardoor je veel aan elkaar hebt en ook veel inzichten krijgt wat je misschien zelf over het hoofd hebt gezien.
 
-
-# 5. Reflecteren
