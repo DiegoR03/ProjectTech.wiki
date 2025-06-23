@@ -216,22 +216,80 @@ Verder heb ik deze week veel gewerkt aan hotfixes binnen de website. Er waren va
 Dit was één van mijn drukste weken van het hele project. Ik wilde in deze week zo veel mogelijk code af krijgen zodat wij zo min mogelijk stress hadden bij het beeïndigen van dit project. Ik wilde wel nog wat belangrijke functies toevoegen aan te website...
 
 #### Other users
-Om mensen te laten mensen moet je natuurlijk wel contact kunnen hebben met elkaar, dus heb ik de otheruser/:id functie geschreven. Deze functie laat 
+Om mensen te laten mensen moet je natuurlijk wel contact kunnen hebben met elkaar, dus heb ik de otheruser/:id functie geschreven. Deze functie laat mensen andere bezoekers vinden via het notificatie systeem dat ik eerder heb beschreven in week 8. Om op een ander profiel te komen heb je twee mogelijkheden:
+* Iemand heeft jouw dier geliked en jij krijgt hierdoor een melding van deze gebruiker (Als je op de melding klikt ga je naar dat profiel)
+* Als jij een dier hebt geliked krijgt de eigenaar een melding binnen om jou toegang te geven tot zijn profiel, als hij op ja klikt kan jij zijn profiel zien.
 
-Likes fixen
+Deze notificatie is ook een template die de userID van de afkomstige gebruiker meeneemt en daarmee jou de andere user laat renderen:
+`        if (!otherId) return res.redirect('/login');`
+            `const user = await userCollection.findOne({ _id: new ObjectId(otherId) });`
+            `res.render('otheruser', {`
+                `firstName: user.firstName || '',`
+                `lastName: user.lastName || '',`
+                `email: user.email || '',`
+                `userStory: user.userStory || '',`
+                `profileImage: user.profileImage || '',`
+                `loggedIn: !!req.session.userID,`
+                `favorites,`
+                `myPets,`
+                `createdAt: user.createdAt || null`
+            `});`
 
-Hotfixes
+Eenmaal op de andere pagina zie je gelimiteerde informatie over de andere gebruiker, maar wel genoeeg informatie om contact op te kunnen nemen met dit persoon uit interesse voor zijn huisdier
 
-Mergen
+#### Likes fixen
+Tijdens het afmaken van de website kwamen we tegen een probleem aan. Anna had een nieuwe verbeterde knop gemaakt om dieren te liken, maar dit kwam met de prijs dat het huidige systeem niet meer werkte, dus ik nam het op om de hele functie te repareren. Daarnaast gingen we de functie gelijk verbeteren door de refresh weg te halen en een undo button toe te voegen
+
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/39a7ec6a-2fc6-4987-8d93-54f2c1d6901e width= 490 height = auto/>
+<img src=https://github.com/user-attachments/assets/415621e2-5e9b-4ce5-a45c-d06666b4d575 width= 490 height = auto/>
+</p>
+
+#### Hotfixes
+Verder heb ik mij gefocused deze week op wat kleine hotfixes tijdens het mergen van onze code op dev. Omdat wij best vaak samen werken aan een opdracht hebben we soms conflicten, maar deze zijn altijd op te lossen door samen naar code te kijken.
+
 
 ## Week 10
 
-Responsiveness
+#### Responsiveness
+Op veel verschillende pagina's heb ik ervoor gezorgd dat de view responsive was voor beide desktop en mobiel. Eerst was onze website grotendeels beschikbaar voor alleen desktop, maar uiteindelijk wilden wij ook dat deze site beschikbaar was op smallere schermen en mobiel. De pagina's/elementen die ik responsive heb gemaakt zijn:
+* Login / Registreren
+* Wachtwoord veranderen
+* Account (Dus ook alle sections)
+* Other user
+* Search-form
+* Search-form-results
+* Index (Deels)
+* Achtergrond
+* Hamburger Menu
+* Header
+De andere pagina's waren al responsive of was iemand anders destijds mee bezig
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/b7ecea21-ebbf-4994-8edd-b1408a968819 width= 590 height = auto/>
+</p>
 
-Dark mode
 
-Afronden
+#### Dark mode
+Op het allerlaatste moment heb ik op onze website dark mode verwerkt zodat gebruikers een nog betere ervaring hebben als zij onze website bezoeken. Uit beide ervaring en mini-interviews met andere mensen is mijn conclusie dat mensen liever dark mode gebruiken op hun apparaten dan light-mode. 
+* Interview 1 (Vader): "Dark-mode voelt fijner op mijn ogen, als ik lees op mijn ipad dan heb ik ook altijd dark mode aan zodat ik niet blind wordt van de witte achtergrond" 
+* Interview 2 (Vriendin): "Ik gebruik altijd dark-mode op alles, het velt veel fijner en natuurlijker. Kan dat ook op jullie website?
+"
+Om dit voor elkaar te krijgen hebben wij  in onze :root (Te vinden in de css bestanden) allemaal variabelen gemaakt voor kleuren binnen onze website. Zo hebben wij bijvoorbeeld in main{} een lichte achtergrond gebruikt, maar in dark mode hebben wij daar een donkere achtergrond. Dit is beide mogelijk met kleuren, maar ook met foto's.
+Een voorbeeld daarvan is:
+`main {background-image: PetMatch_Background.png`
+`@media (prefers-color-scheme:dark) { main {background-image: PetMatch_Background_Darkmode.png}}`
 
+<p float="left">
+<img src=https://github.com/user-attachments/assets/29fa40a5-ce0e-44fa-9e1c-b0cbed649477 width= 490 height = auto/>
+  <img src=https://github.com/user-attachments/assets/3f764332-56b9-40e7-9ef5-0278807a917b width= 490 height = auto/>
+</p>
+
+#### Mergen
+Als laatste kwam het mergen van `dev` naar `main`, dit was best wel een moeilijke taak omdat er veel merge errors waren. Dit was gebeurd door een paar redenen:
+* Rommelige laatste uploads
+* Al bestaande files op main (Foute upload)
+
+Na lang trouble shooten en fixen konden we eindelijk zeggen dat wij deze website hadden afgerond....
 
 ***
 
