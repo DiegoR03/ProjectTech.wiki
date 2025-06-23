@@ -7,7 +7,7 @@
 * Xavannah Baars 
 
 ## 1.2 Rolverdeling
-* Diego Ramón Schluter - Backend Developer 
+* Diego Ramón Schluter - Frontend en Backend Developer 
 * Ocean Gonen - Backend Developer 
 * Anna Tolhuis - Frontend en Backend Developer 
 * Xavannah Baars - Frontend Developer 
