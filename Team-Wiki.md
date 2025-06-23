@@ -167,8 +167,7 @@ We hebben voor een interactieve pet-matching website waarop gebruikers huisdiere
 
 * **Het gezin** | Zoekt een gezinsvriendelijk huisdier dat kindvriendelijk, speels maar ook goed te begeleiden is. Filters op energieniveau, leeftijd en gedrag helpen hen de juiste keuze te maken.
 
-**De fokker of verzorger **
-Wil eenvoudig dieren kunnen aanbieden met foto's en kenmerken via een uploadformulier. Zo kunnen ze snel en overzichtelijk een dier presenteren aan geïnteresseerde gebruikers. 
+* **De fokker of verzorger** | Wil eenvoudig dieren kunnen aanbieden met foto's en kenmerken via een uploadformulier. Zo kunnen ze snel en overzichtelijk een dier presenteren aan geïnteresseerde gebruikers. 
 
 ## 3.2 Visueel communiceren
 ## 3.3 Stijlgids
