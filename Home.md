@@ -304,6 +304,12 @@ We zijn begonnen met een lijst maken van alle paginas die er ontworpen moesten w
 ### Browse 
 
 ### Detail
+Voor deze pagina waren dingen, zoals **Visuele hyrarchie**, **structuur** en **toegankelijkheid** erg belangrijk. Het moet goed leesbaar en door te scannen zijn voor een gebruiker. Hiervoor hebben we een duidelijke structuur neergezet waarin:
+* Filter labels duidelijk terug komen op de pagina.
+* Meerder foto's in een slider weergegeven worden (Op meerdere manieren toegankelijk).
+* Omschrijving van het dier duidelijk weergegeven.
+* Extra informatie wordt onder de omschrijving weergegeven.
+* Like functie die de pagina niet laat herladen en duidelijk aangeeft als het dier is geliked. 
 
 ### Account 
 
