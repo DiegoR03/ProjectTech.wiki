@@ -284,7 +284,32 @@ Voor ons concept wouden we graag een gebruiksvriendelijke website maken die wel 
 
 # 4. Prototypen
 ## 4.1 Prototypeontwikkeling
-## 4.2 Documentatie
+
+We zijn begonnen met een lijst maken van alle paginas die er ontworpen moesten worden. 
+
+* Homepage
+* Browse (Filters)
+* Detail
+* Accouunt (Huisdieren aanbieden, Husdieren settings, Profiel wijzigen)
+* Favorites (Favoriete dieren laten zien)
+* Login
+* Register account
+* Pet search profile
+* Forgot password
+
+
+## 4.2 Documentatie per pagina 
+### Homepage
+
+### Browse 
+
+### Detail
+
+### Account 
+
+### Search profile 
+
+### Login
 
 
 # 5. Evalueren
@@ -308,3 +333,7 @@ Voor ons concept wouden we graag een gebruiksvriendelijke website maken die wel 
 
 # 9. Vakkundig ontwerpen
 ## 9.1 Standaarden
+
+Security 
+
+Performance 
