@@ -33,7 +33,7 @@ In de laatste week rondde ik alle micro-animaties af: fade-ins voor afbeeldingen
 
 # 4. Feedback 
 
-Ik kon zelf niet bij de sessies zijn wegens werk, maar mijn team noteerde alle feedback voor me.
+Ik kon helaas zelf niet aanwezig zijn bij de feedbacksessies omdat ik het niet goed ingepland had met werk maar gelukkig heeft mijn groepje alles netjes genoteerd waardoor ik ook wist wat voor feedback we gekregen hadden.
 
 ## Visuele toegankelijkheid
 ­We kregen te horen dat ons kleurcontrast te laag was. Ik paste de huisstijlkleuren aan voor betere leesbaarheid en inclusie van slechtzienden.
