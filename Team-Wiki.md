@@ -143,11 +143,14 @@ We hebben voor een interactieve pet-matching website waarop gebruikers huisdiere
 ### Job Stories 
 **Ocean**
 
-De Familiegebruiker Wanneer ik een huisdier wil adopteren en mijn gezin moet betrekken bij de beslissing, wil ik een functie in de app die het mogelijk maakt om dierenprofielen te delen met mijn gezinsleden, zodat we samen kunnen bespreken welk huisdier we willen adopteren en er een gezamenlijke beslissing genomen kan worden.
+De Familiegebruiker 
+Wanneer ik een huisdier wil adopteren en mijn gezin moet betrekken bij de beslissing, wil ik een functie in de app die het mogelijk maakt om dierenprofielen te delen met mijn gezinsleden, zodat we samen kunnen bespreken welk huisdier we willen adopteren en er een gezamenlijke beslissing genomen kan worden.
 
-De Verantwoordelijke Dierenliefhebber Wanneer ik geïnteresseerd ben in het adopteren van een huisdier, wil ik gedetailleerde informatie kunnen vinden over de gezondheid, het gedrag en de vereisten van het dier, zodat ik er zeker van ben dat ik het dier de juiste zorg kan bieden en het een goed thuis kan geven.
+De Verantwoordelijke Dierenliefhebber 
+Wanneer ik geïnteresseerd ben in het adopteren van een huisdier, wil ik gedetailleerde informatie kunnen vinden over de gezondheid, het gedrag en de vereisten van het dier, zodat ik er zeker van ben dat ik het dier de juiste zorg kan bieden en het een goed thuis kan geven.
 
-De Ervaren Dierenbezitter Wanneer ik een tweede of derde huisdier wil adopteren, wil ik kunnen filteren op dieren die specifieke gedragskenmerken of behoeften hebben die passen bij mijn ervaring met huisdieren, zodat ik zeker weet dat het nieuwe huisdier goed in mijn bestaande situatie past en ik het juiste niveau van zorg kan bieden.
+De Ervaren Dierenbezitter 
+Wanneer ik een tweede of derde huisdier wil adopteren, wil ik kunnen filteren op dieren die specifieke gedragskenmerken of behoeften hebben die passen bij mijn ervaring met huisdieren, zodat ik zeker weet dat het nieuwe huisdier goed in mijn bestaande situatie past en ik het juiste niveau van zorg kan bieden.
 
 **Xavannah**
 
@@ -164,14 +167,14 @@ When I’m looking for a pet but not ready to commit yet, I want to save pets to
 
 **Anna**
 
-**De oudere gebruiker **
+**De oudere gebruiker**
 * Zoekt een rustig, ouder huisdier en wil dit eenvoudig kunnen vinden via duidelijke filters en een overzichtelijke, eenvoudige interface. Belangerijk is dat de gebruiker dit makkelijk kan vinden en het ook goed en duidelijk leesbaar is.
 
-**De dierenvriend **
+**De dierenvriend**
 * Wil meerdere favoriete dieren kunnen opslaan en meldingen ontvangen over beschikbaarheid. Zo blijft hij op de hoogte en kan hij snel reageren als er een match vrijkomt.
 
-**Het gezin **
-Zoekt een gezinsvriendelijk huisdier dat kindvriendelijk, speels maar ook goed te begeleiden is. Filters op energieniveau, leeftijd en gedrag helpen hen de juiste keuze te maken.
+**Het gezin**
+* Zoekt een gezinsvriendelijk huisdier dat kindvriendelijk, speels maar ook goed te begeleiden is. Filters op energieniveau, leeftijd en gedrag helpen hen de juiste keuze te maken.
 
 **De fokker of verzorger **
 Wil eenvoudig dieren kunnen aanbieden met foto's en kenmerken via een uploadformulier. Zo kunnen ze snel en overzichtelijk een dier presenteren aan geïnteresseerde gebruikers. 
