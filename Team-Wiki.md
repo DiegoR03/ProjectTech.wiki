@@ -237,6 +237,20 @@ De gebruikers hebben niet altijd zin om een heel account aan te maken, terwijl z
 ## 3.2 Visueel communiceren
 ## 3.3 Stijlgids
 
+### Naam en merkidentiteit
+Naam: PetMatch
+Slogan: “Find your purr-fect match with PetMatch!”
+Visie: “Discover your ideal pet companion through our tailored matching algorithm that considers your lifestyle and preferences.”
+Misie: “At PetMatch, we simplify pet adoption by connecting you with your ideal furry friend through a smart, personalized platform. Together, we create joyful, lasting relationships while giving shelter animals the loving homes they deserve.”
+
+### Kleuren en vormgeving
+**Kleuren:**
+* Primaire kleur: Blauw - #4177BE
+* Accent kleur: Oranje - #F47429
+* Font kleur: Donkerblauw - #0D3149
+* Achtergrond kleur: #FFFFFF
+
+Vormgeving: Ronde vormen voor een zachtere uitstraling. Simpel en strak om de dieren nar voren te laten komen en gebruik maken van dierlijke elementen. Ook simpel en strak om bij onze volwassene doelgroep aan te sluiten.
 
 # 4. Prototypen
 ## 4.1 Prototypeontwikkeling
