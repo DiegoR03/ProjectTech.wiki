@@ -29,7 +29,7 @@
 ## Job stories
 * **Het juiste huisdier voor jou kiezen** | Als ik niet zeker weet welk huisdier bij me past, wil ik beschikbare dieren filteren op ras, leeftijd en gedrag, zodat ik het geschikte dier kan selecteren.
 
-* ** Een huisdierenprofiel bekijken** | Als ik een huisdier tegenkom dat me interesseert, wil ik foto's, video's en een profiel bekijken, zodat ik het gedrag en uiterlijk kan begrijpen voordat ik een afspraak maak.
+* **Een huisdierenprofiel bekijken** | Als ik een huisdier tegenkom dat me interesseert, wil ik foto's, video's en een profiel bekijken, zodat ik het gedrag en uiterlijk kan begrijpen voordat ik een afspraak maak.
 
 * **Huisdieren opslaan** | Als ik op zoek ben naar een huisdier, maar nog niet klaar ben om me te binden, wil ik huisdieren opslaan in een lijst met favorieten, zodat ik ze later gemakkelijk kan vinden en vergelijken.
 
