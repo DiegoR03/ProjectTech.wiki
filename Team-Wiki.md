@@ -132,4 +132,35 @@ Het doel van matchlogica is om dieren te rangschikken of selecteren op basis van
 | Aanbevelingen mogelijk| Ja               | Nee          |
 | Gebruikerservaring     | Flexibel | Strikt       |
 
+# 3. Conceptualiseren & verbeelden
+## 3.1 Conceptontwikkeling
+## 3.2 Visueel communiceren
+## 3.3 Stijlgids
 
+
+# 4. Prototypen
+## 4.1 Prototypeontwikkeling
+## 4.2 Documentatie
+
+
+# 5. Evalueren
+## 5.1 Productfeedback
+
+
+# 6. Samen ontwerpen
+## 6.1 Feedback op teamrol
+## 6.2 Hulp vragen
+
+
+# 7. Georganiseerd ontwerpen
+## 7.1 Projectplanning
+## 7.2 Verslaglegging
+
+
+# 8. Professioneel ontwerpen
+## 8.1 Zelfreflectie
+## 8.2 Presenteren
+
+
+# 9. Vakkundig ontwerpen
+## 9.1 Standaarden
