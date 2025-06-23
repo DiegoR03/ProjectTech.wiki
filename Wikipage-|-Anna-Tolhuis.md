@@ -66,7 +66,7 @@ Voor de login-, registratie- en homepage heb ik extra aandacht besteed aan visue
 Deze fase hielp ons als team om het fundament te leggen van de site-structuur. We konden elkaars ideeën bespreken en combineren.
 
 ## Week 5
-###Fave page
+**Fave page**
 Voor de favoriete pagina willen we gebruik maken van de search filter functie, om zo de gebruiker een makkelijkere manier gegeven bij dieren te komen. We konden dit ook doen bij de browse pagina, maar hier staan zoveel dieren dat het behoorlijk zwaar gaat zijn voor de zoek functie en wij dan ook niet weten of de gebruiker wel met het juiste resultaat gaat komen. Ook voelde dit overbodig door onze ruime filter opties.
 
 **Basis**
