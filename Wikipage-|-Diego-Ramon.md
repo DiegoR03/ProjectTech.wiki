@@ -69,50 +69,9 @@ Wanneer ik nog een huisdier wil adopteren, wil ik in de app een functie zodat ik
   <img src=https://github.com/user-attachments/assets/069333c1-4d6f-4d9b-8a0b-14ecd2092fa6 width = 200 height = auto/>
 </p>
 
-## Gedaan
-### Account
-Login (Get info van MongoDB)
-Registreer (InsertOne naar MongoDB)
-Password change (UpdateOne naar MongoDB)
-CSS voor alle drie
-
-### Account pagina
-MyInfo
-- Edit profile (Image[border-radius: 50%], Name, Story)
-- My Pets
-Recently Viewed
-- Max 5
-- Zelfde stijl als browse.ejs
-Favorites
-- Zelfde stijl als browse.ejs
-Post a Pet
-- Meerdere foto's toevoegen
-- Naam geven
-- General Info (Breed, Type, Size, Gender, Age, Castrated, Coat, Has Shots)
-- Living Situation (Good with: Children, Dogs, Cats. Is Alone Often)
-- Pet Personality (Is Active, Housetrained, Comfortable with Strangers, Playful, Paired with Another Pet)
-- Description 
-
-Search Profiles
-- Show created profiles from FindMyMatch()
-- Load Search
-- Delete Search
-
+# Gedaan Per pagina
+## Algemeen
 Menu Button CSS (Bij 900px breedte veranders de nav in een hamburger menu)
-
-### Header
-Buttons
-- Home
-- Browse
-Dropdowns
-- Notifications
-- Account 
-- Log out
-Profile Image
-- Laat de profiel foto zien van de huidige gebruiker
-
-Menu Button
-- Buttons goed alignen (Display flex)
 
 ### Notifications
 * Stuur notificatie naar eigenaar van dier als iemand hun dier opslaat
@@ -123,19 +82,87 @@ Menu Button
 * Mensen kunnen dieren liken en in hun favorieten opslaan op de account>favorites
 * Mensen kunnen terug kijken, de detail pagina bezoeken en zelfs de favorite verwijderen
 
-### Pull Requests
-* Veel geholpen met pull requests
-* Code gefixed waar veel errors in zaten
-* Merge errors gefixed en verbeterd
+### Header
+Buttons
+- Home
+- Browse
+Dropdowns
+- Notifications (Vraag toestemming om op iemands profiel te kijken)
+- Account 
+- Log out
+Profile Image
+- Laat de profiel foto zien van de huidige gebruiker
+
+### Menu Button
+- Buttons goed alignen (Display flex)
 
 ### Achtergrond
 * De achtergrond art gemaakt
 * Nightmode achtergrond gemaakt
 * Phone achtergrond gemaakt
 
+### Pull Requests
+* Veel geholpen met pull requests
+* Code gefixed waar veel errors in zaten
+* Merge errors gefixed en verbeterd
+
 ### Code
 * Eind code gemerged
 * Minify
+
+## Login Pagina
+* Login (Get info van MongoDB)
+* Registreer (InsertOne naar MongoDB)
+* Password change (UpdateOne naar MongoDB)
+* CSS voor alle drie
+
+## Account pagina
+MyInfo
+- Edit profile (Image[border-radius: 50%], Name, Story)
+- My Pets
+Recently Viewed
+- Max 5
+- Zelfde stijl als browse.ejs
+Favorites
+- Een hele lijst van alle favorites die jij hebt uitgekozen
+- Je kan deze favorites ook verwijderen
+- Als je deze favorites toch weer terug wilt hebben krijg je een undo button
+Post a Pet
+- Meerdere foto's toevoegen
+- Naam geven
+- General Info (Breed, Type, Size, Gender, Age, Castrated, Coat, Has Shots)
+- Living Situation (Good with: Children, Dogs, Cats. Is Alone Often)
+- Pet Personality (Is Active, Housetrained, Comfortable with Strangers, Playful, Paired with Another Pet)
+- Description 
+Search Profiles
+- Show created profiles from FindMyMatch()
+- Load Search
+- Delete Search
+CSS
+* Dark-mode css
+* Responsive
+
+
+## Browse Pagina
+* Dark-mode css
+* Like button toegevoegd (Alleen code, css is door Anna gedaan)
+
+## Search-Form
+* Dark-mode css
+* Responsive
+* Minor CSS changes (Voor beter toegankelijkheid)
+
+## Search-Form-Results
+* Dark-mode css
+* Responsive
+* Minor CSS changes (Voor beter toegankelijkheid)
+* FindMyMatch() fix (De search functie deed het niet meer)
+
+## Index
+* Dark-mode css
+* Responsive
+* Minor CSS changes (Voor beter toegankelijkheid)
+* Like button toegevoegd (Alleen code, css is door Anna gedaan)
 
 ## Prototype ontwikkeling
 ### Login/Register Page
