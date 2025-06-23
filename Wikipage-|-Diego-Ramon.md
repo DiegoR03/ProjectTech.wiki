@@ -154,7 +154,7 @@ Ook worden deze recente dieren verwijderd na `120 uur (vijf dagen)` zodat het ni
   <img src=https://github.com/user-attachments/assets/25c77366-f646-458b-b9bc-163a1fb4c64a width= 490 height = auto/>
 </p>
 
-### Week 6
+## Week 6
 #### Favorites
 Naast het feit dat mensen terug kunnen kijken naar hun recente dieren willen wij ze ook de optie geven om dieren op te slaan als hun favorieten. Zo kunnen mensen makkelijk en snel de dieren vergelijken waar zij aan denken om te adopteren. Om een dier op te slaan klikken ze op het knopje met een hartje, zodra ze die knop inklikken word het dier opgeslagen via een `./post` in `MongoDB` onder hun `userID`. Deze favorieten worden daarna laten zien op de `account pagina onder Favorites`.
 
@@ -175,19 +175,48 @@ Naast het feit dat jij deze dieren kan uploaden, kan jij ze ook zien in de MyInf
   <img src=https://github.com/user-attachments/assets/346b550d-1db1-4c6d-87d6-adb5b1a1a67a width= 490 height = auto/>
 </p>
 
+## Week 7
+Dit was mijn minst actieve week omdat ik in deze week mijn special StoryTelling af moest ronden. Er moest nog zeer wat gedaan worden dus had ik met mijn team afgesproken dat ik in deze week wat meer op dat andere vak kon focussen.
+
+Echter heb ik wel nog wat kleine codeer momenten gehad, maar niet iets opmerkbaar om hier te plaatsen...
+
 ## Week 8
-Search profiles
+#### Search profiles
 Om gebruikers snel hun beste zoekopties te te laten vinden hebben wij ervoor gezorgd dat je jouw search profiles terug kan vinden op jouw profiel. Ook hier maken wij gebruik van een .post(save-answers) zodat deze objecten terug kunnen worden geroepen vanuit MongoDB. Al hun gekozen opties worden opgeslagen als String en worden daarna in .get('/account') gelezen als savedAnswers: user?.savedAnswers || []
 
 <p float="left">
-  <img src=https://github.com/user-attachments/assets/346b550d-1db1-4c6d-87d6-adb5b1a1a67a width= 490 height = auto/>
+  <img src=https://github.com/user-attachments/assets/a78f764a-e00f-4999-b211-d1dbb821eaeb width= 490 height = auto/>
 </p>
-![image](https://github.com/user-attachments/assets/a78f764a-e00f-4999-b211-d1dbb821eaeb)
 
+#### Header
+Gebruikers moeten een snelle maar makkelijke manier hebben om tussen de pagina's te navigeren, dus heb ik een responsive header gemaakt met meerdere functies:
+* Home button (Brengt de gebruiker naar "/index" of "/"
+* Browse button (Brengt de gebruiker naar "/browse"
+* Notificatie button (Als de gebruiker een dier liked krijgt de eigenaar een melding binnen dat die gebruiker zijn dier als favoriet heeft gekozen. Dit is belangrijk voor de matching functie)
+
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/3a4f7e61-c5db-4d68-a3e7-02571ddca9e1 width= 490 height = auto/>
+</p>
+
+* Account drop down (Hier kan de gebruiker kiezen om naar de "/account" pagina de gaan of door uit te loggen via "/logout" met `req.session.destroy()`
+
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/f5db9b59-7805-4144-805c-9249799eb29e width= 490 height = auto/>
+</p>
+
+
+#### Hot fixes
+Verder heb ik deze week veel gewerkt aan hotfixes binnen de website. Er waren vaak issues met het mergen van de code waardoor wij steeds niet ons resultaat konden laten zien. Ook hebben wij feedback ontvangen die wij meteen hebben verwerken in onze website.
+
+<p float="left">
+  <img src=https://github.com/user-attachments/assets/f7ee847c-c750-4c7a-a5f3-efe3168be9da width= 490 height = auto/>
+</p>
 
 ### Week 9
+Dit was één van mijn drukste weken van het hele project. Ik wilde in deze week zo veel mogelijk code af krijgen zodat wij zo min mogelijk stress hadden bij het beeïndigen van dit project. Ik wilde wel nog wat belangrijke functies toevoegen aan te website...
 
-Other users
+#### Other users
+Om mensen te laten mensen moet je natuurlijk wel contact kunnen hebben met elkaar, dus heb ik de otheruser/:id functie geschreven. Deze functie laat 
 
 Likes fixen
 
